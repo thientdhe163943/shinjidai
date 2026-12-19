@@ -1,4 +1,4 @@
-/* Chuyển ngôn ngữ 日本語 / Tiếng Việt cho các trang Shinjidai.
+/* Chuyển ngôn ngữ 日本語 / Tiếng Việt cho toàn bộ site.
  * - Lựa chọn được lưu trong localStorage ("lang") và dùng chung cho mọi trang.
  * - Có thể mở thẳng bằng ?lang=vi hoặc ?lang=ja.
  * - Chữ nằm trong ảnh không dịch được; với các ảnh tiêu đề và ảnh món ăn, bản tiếng Việt
@@ -218,6 +218,9 @@
   // 47 tỉnh/thành
   var PREF = { '北海道': 'Hokkaido', '青森県': 'Aomori', '岩手県': 'Iwate', '宮城県': 'Miyagi', '秋田県': 'Akita', '山形県': 'Yamagata', '福島県': 'Fukushima', '茨城県': 'Ibaraki', '栃木県': 'Tochigi', '群馬県': 'Gunma', '埼玉県': 'Saitama', '千葉県': 'Chiba', '東京都': 'Tokyo', '神奈川県': 'Kanagawa', '新潟県': 'Niigata', '富山県': 'Toyama', '石川県': 'Ishikawa', '福井県': 'Fukui', '山梨県': 'Yamanashi', '長野県': 'Nagano', '岐阜県': 'Gifu', '静岡県': 'Shizuoka', '愛知県': 'Aichi', '三重県': 'Mie', '滋賀県': 'Shiga', '京都府': 'Kyoto', '大阪府': 'Osaka', '兵庫県': 'Hyogo', '奈良県': 'Nara', '和歌山県': 'Wakayama', '鳥取県': 'Tottori', '島根県': 'Shimane', '岡山県': 'Okayama', '広島県': 'Hiroshima', '山口県': 'Yamaguchi', '徳島県': 'Tokushima', '香川県': 'Kagawa', '愛媛県': 'Ehime', '高知県': 'Kochi', '福岡県': 'Fukuoka', '佐賀県': 'Saga', '長崎県': 'Nagasaki', '熊本県': 'Kumamoto', '大分県': 'Oita', '宮崎県': 'Miyazaki', '鹿児島県': 'Kagoshima', '沖縄県': 'Okinawa' };
   for (var k in PREF) VI[k] = PREF[k];
+  // Từ điển cho các trang công ty và blog (assets/js/i18n-dict.js, nạp trước file này)
+  var EXTRA = window.I18N_VI_EXTRA || {};
+  for (var e in EXTRA) if (VI[e] == null) VI[e] = EXTRA[e];
 
   // Ảnh có chữ tiếng Nhật: chú thích tiếng Việt theo đúng chữ in trên ảnh
   // (alt gốc của trang không còn khớp với ảnh nên không dùng alt ở đây). Khóa = tên file ảnh.
@@ -286,6 +289,32 @@
       var box = el.closest('.item-container');
       var ttl = box && box.querySelector('.item-ttl');
       if (ttl && /営業時間|駐車場|Giờ mở cửa|Bãi đỗ xe/.test(ttl.getAttribute('data-ja') || ttl.textContent)) return translateHours(key);
+    }
+    return translatePattern(key);
+  }
+
+  // ---------- Các mẫu lặp lại trên trang công ty / blog ----------
+  function translatePattern(key) {
+    var m;
+    if ((m = key.match(/^ページ (\d+)$/))) return 'Trang ' + m[1];
+    if ((m = key.match(/^(\d{4})年(\d{1,2})月(\d{1,2})日$/))) return m[3] + '/' + m[2] + '/' + m[1];
+    if ((m = key.match(/^(\d{4})年(\d{1,2})月$/))) return 'Tháng ' + m[2] + '/' + m[1];
+    if ((m = key.match(/^(\d{4})年$/))) return 'Năm ' + m[1];
+    if ((m = key.match(/^(\d{1,2})月$/))) return 'Tháng ' + m[1];
+    if ((m = key.match(/^Go to (?:the )?(.+?)( category)?( archives)?\.$/))) {   // title của breadcrumb
+      var inner = translate(m[1]);
+      return inner == null ? null : 'Đến ' + (m[3] ? 'lưu trữ ' : '') + inner;
+    }
+    // Tiêu đề kiểu "Bài viết | Tháng | Công ty" hay "Công ty » Bài viết": dịch từng đoạn
+    if (/[|»]/.test(key)) {
+      var hit = false;
+      var parts = key.split(/(\s*[|»]\s*)/).map(function (p, i) {
+        if (i % 2 || !p) return p;
+        var t = translate(p);
+        if (t != null) { hit = true; return t; }
+        return p;
+      });
+      return hit ? parts.join('') : null;
     }
     return null;
   }
@@ -400,7 +429,9 @@
   var caps = [];   // [img] — ảnh có alt tiếng Việt viết theo nội dung ảnh
   function addCaptions() {
     document.querySelectorAll('#contents img').forEach(function (img) {
-      var file = (img.getAttribute('src') || '').split('/').pop();
+      var src = img.getAttribute('src') || '';
+      if (!/(^|\/)img\/shinjidai2?\//.test(src)) return;   // chỉ ảnh của trang Shinjidai (trang khác có ảnh trùng tên)
+      var file = src.split('/').pop();
       var c = CAPTIONS[file];
       if (!c) return;
       caps.push([img]);
@@ -413,8 +444,33 @@
   function lead(s) { return (s.match(/^\s*/) || [''])[0]; }
   function trail(s) { return (s.match(/\s*$/) || [''])[0]; }
 
+  // Phông tiếng Nhật (Meiryo, Noto Sans JP, Hiragino…) xếp dấu tiếng Việt bị lệch. Khi ở tiếng Việt,
+  // chữ Latin/có dấu dùng phông hệ thống hỗ trợ tiếng Việt; chữ Nhật vẫn rơi về phông gốc.
+  var viFont = document.createElement('style');
+  viFont.className = 'i18n-vi-font';
+  (function () {
+    var range = 'U+0000-024F, U+0300-036F, U+1E00-1EFF, U+2000-206F, U+20AB';
+    var fams = { sans: ['Noto Sans JP', 'メイリオ', 'Meiryo', 'Hiragino Kaku Gothic ProN', 'Hiragino Kaku Gothic Pro',
+                        'ヒラギノ角ゴ Pro', 'ヒラギノ角ゴ ProN W3', 'Hiragino Sans', 'ＭＳ Ｐゴシック', 'MS PGothic', 'Yu Gothic', '游ゴシック'],
+                 serif: ['Hiragino Mincho ProN', 'ヒラギノ明朝 ProN W3', 'HG明朝E', 'ＭＳ Ｐ明朝', 'ＭＳ 明朝', 'Yu Mincho', '游明朝'] };
+    var src = { sans: { 400: 'local("Segoe UI"), local("SegoeUI"), local("Helvetica Neue"), local("Roboto"), local("Arial"), local("ArialMT")',
+                        700: 'local("Segoe UI Bold"), local("SegoeUI-Bold"), local("Helvetica Neue Bold"), local("Roboto Bold"), local("Arial Bold"), local("Arial-BoldMT")' },
+                serif: { 400: 'local("Times New Roman"), local("TimesNewRomanPSMT"), local("Noto Serif"), local("Georgia")',
+                         700: 'local("Times New Roman Bold"), local("TimesNewRomanPS-BoldMT"), local("Noto Serif Bold"), local("Georgia Bold")' } };
+    var css = '';
+    ['sans', 'serif'].forEach(function (kind) {
+      fams[kind].forEach(function (f) {
+        [400, 700].forEach(function (w) {
+          css += '@font-face{font-family:"' + f + '";src:' + src[kind][w] + ';font-weight:' + (w === 400 ? '100 500' : '600 900') + ';unicode-range:' + range + '}';
+        });
+      });
+    });
+    viFont.textContent = css;
+  })();
+
   function apply(lang) {
     var vi = lang === 'vi';
+    if (vi) document.head.appendChild(viFont); else if (viFont.parentNode) viFont.parentNode.removeChild(viFont);
     textOrig.forEach(function (orig, node) {
       node.nodeValue = vi ? lead(orig) + translate(orig, node.parentNode) + trail(orig) : orig;
     });
