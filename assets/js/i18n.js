@@ -18,7 +18,7 @@
     '新時代44': 'Shinjidai 44',
     '株式会社ファッズ [ PHADS ]': 'Công ty PHAD\'S',
     // thanh menu trên cùng
-    'トップ': 'Trang chủ', 'ご予約': 'Đặt bàn', '店舗一覧': 'Danh sách quán',
+    'トップ': 'Trang chủ', 'ご予約': 'Đặt bàn', '運営': 'Chủ quản', 'ブランド': 'Thương hiệu', 'テクノロジー': 'Công nghệ', 'メニュー': 'Danh mục', 'フォローする': 'Theo dõi', '店舗一覧': 'Danh sách quán',
     'フランチャイズ': 'Nhượng quyền',
     'ニュース': 'Tin tức',
     '続きを見る': 'Xem tiếp',
@@ -58,7 +58,7 @@
     '新時代の姉妹ブランド': 'Thương hiệu chị em của Shinjidai',
     '新時代店舗一覧': 'Danh sách quán Shinjidai',
     '新時代44店舗一覧': 'Danh sách quán Shinjidai 44',
-    '新時代公式Instagram': 'Instagram chính thức của Shinjidai',
+    '新時代公式Instagram': 'Instagram Shinjidai', '新時代公式Facebook': 'Fanpage Shinjidai', '新時代公式TikTok': 'TikTok Shinjidai',
     '新時代公式Twitter': 'Twitter chính thức của Shinjidai',
     'ファッズChannel': 'Kênh YouTube PHAD\'S',
     '▲「': '▲ “',

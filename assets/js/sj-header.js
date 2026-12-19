@@ -22,6 +22,12 @@
     h.classList.toggle('sj-compact', compact);
     if (!compact) setOpen(false);
     space.style.height = (h.getBoundingClientRect().height) + 'px';
+    // chân trang chung: cùng cách phóng cỡ, xếp cột khi hẹp
+    var ft = document.getElementById('sj-footer');
+    if (ft) {
+      ft.style.zoom = z === 1 ? '' : z;
+      ft.classList.toggle('sjf-compact', ft.getBoundingClientRect().width * s < 760);
+    }
   }
   function setOpen(open) {
     h.classList.toggle('is-open', open);
@@ -37,6 +43,7 @@
   });
 
   fit();
+  document.addEventListener('DOMContentLoaded', fit);
   window.addEventListener('load', fit);
   var t;
   window.addEventListener('resize', function () { clearTimeout(t); t = setTimeout(fit, 100); });
