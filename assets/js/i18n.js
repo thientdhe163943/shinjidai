@@ -1,5 +1,5 @@
 /* Chuyển ngôn ngữ 日本語 / Tiếng Việt cho toàn bộ site.
- * - Lựa chọn được lưu trong localStorage ("lang") và dùng chung cho mọi trang.
+ * - Mặc định: tiếng Việt. Lựa chọn được lưu trong localStorage ("lang") và dùng chung cho mọi trang.
  * - Có thể mở thẳng bằng ?lang=vi hoặc ?lang=ja.
  * - Chữ nằm trong ảnh không dịch được; với các ảnh tiêu đề và ảnh món ăn, bản tiếng Việt
  *   hiện thêm một dòng chú thích.
@@ -485,12 +485,15 @@
   function addSwitch() {
     var css = document.createElement('style');
     css.textContent =
-      '.i18n-switch{position:fixed;left:12px;bottom:12px;z-index:2147483000;display:flex;border-radius:999px;overflow:hidden;' +
-      'box-shadow:0 2px 10px rgba(0,0,0,.3);font:600 13px/1 "Hiragino Sans","Meiryo",Arial,sans-serif;background:#fff}' +
-      '.i18n-switch button{all:unset;cursor:pointer;padding:10px 14px;color:#333;background:#fff;white-space:nowrap}' +
+      '.i18n-switch{position:fixed;left:50%;top:6px;transform:translateX(-50%);z-index:2147483000;display:flex;border-radius:999px;overflow:hidden;' +
+      'box-shadow:0 2px 10px rgba(0,0,0,.3);font:600 12px/1 "Hiragino Sans","Meiryo",Arial,sans-serif;background:#fff}' +
+      '.i18n-switch button{all:unset;cursor:pointer;padding:8px 12px;color:#333;background:#fff;white-space:nowrap}' +
       '.i18n-switch button+button{border-left:1px solid #ddd}' +
       '.i18n-switch button[aria-pressed="true"]{background:#e00012;color:#fff}' +
       '.i18n-switch button:focus-visible{outline:3px solid #000;outline-offset:-3px}' +
+      // màn hình hẹp: nhãn ngắn để không che logo / "Trang chủ" ở đầu trang
+      '.i18n-switch .s{display:none}' +
+      '@media (max-width:600px){.i18n-switch .l{display:none}.i18n-switch .s{display:inline}.i18n-switch button{padding:7px 10px}}' +
       // trang 店舗一覧: nhãn & nút tiếng Việt dài hơn tiếng Nhật
       'html.lang-vi .item-ttl{white-space:nowrap;flex-shrink:0;letter-spacing:0;font-size:12px;text-align:center}' +
       'html.lang-vi .item-ttl.length-long{min-width:80px}' +
@@ -500,12 +503,13 @@
     box.className = 'i18n-switch';
     box.setAttribute('role', 'group');
     box.setAttribute('aria-label', 'Language / 言語 / Ngôn ngữ');
-    [['ja', '日本語'], ['vi', 'Tiếng Việt']].forEach(function (o) {
+    [['ja', '日本語', 'JP'], ['vi', 'Tiếng Việt', 'VN']].forEach(function (o) {
       var b = document.createElement('button');
       b.type = 'button';
       b.setAttribute('data-lang', o[0]);
       b.setAttribute('lang', o[0]);
-      b.textContent = o[1];
+      b.setAttribute('aria-label', o[1]);
+      b.innerHTML = '<span class="l">' + o[1] + '</span><span class="s" aria-hidden="true">' + o[2] + '</span>';
       b.addEventListener('click', function () { apply(o[0]); });
       box.appendChild(b);
     });
@@ -522,7 +526,7 @@
     var q = (location.search.match(/[?&]lang=(ja|vi)\b/) || [])[1];
     var saved = null;
     try { saved = localStorage.getItem('lang'); } catch (e) {}
-    apply(q || saved || 'ja');
+    apply(q || saved || 'vi');
   }
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);

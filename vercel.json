@@ -1,0 +1,5 @@
+{
+  "redirects": [
+    { "source": "/", "destination": "/shinjidai.html", "permanent": false }
+  ]
+}
