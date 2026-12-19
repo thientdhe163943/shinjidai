@@ -1,0 +1,2081 @@
+@charset 'utf-8';
+
+/*
+---------------------------------------
+page
+---------------------------------------
+*/
+
+.page #header h2 {
+	position: absolute;
+	left: 14px;
+	top: 10px;
+	z-index: 99999999;
+	display: none;
+}
+
+.page #header h2.fixed {
+	position: fixed;
+}
+
+
+
+@media only screen and (min-width: 1026px) {
+.page .topic-path {
+	max-width: 880px;
+	margin: 20px auto;
+	font-size: 1.8rem;
+	line-height: 1.75;
+}
+
+.page .topic-path * {
+	font-size: 1.8rem;
+}
+
+.page .topic-path a {
+	text-decoration: underline;
+}
+}
+
+@media only screen and (max-width: 1025px) {
+.page .topic-path {
+	max-width: 880px;
+	margin: 20px auto;
+	font-size: 3.5rem;
+	line-height: 1.75;
+}
+
+.page .topic-path * {
+	font-size: 3.5rem;
+}
+
+.page .topic-path a {
+	text-decoration: underline;
+}
+}
+
+.comingsoon {
+	text-align: center;
+	background: #fafafa;
+	padding: 100px 0;
+}
+
+.comingsoon p {
+	display: inline-block;
+	font-size: 3rem;
+	color: #e62e2e;
+	border: solid 1px #e62e2e;
+	padding: 10px 30px;
+}
+
+/*
+---------------------------------------
+news
+---------------------------------------
+*/
+
+#news #wrapper {
+	background: #f3f3f3;
+}
+
+#news #header {
+	background: url(https://www.phads.jp/img/news/news-bg.html) center 80px repeat fixed;
+}
+
+#news #header h1 {
+	text-align: center;
+	padding: 60px 20px;
+}
+
+#news #contents {
+	max-width: 880px;
+	margin: 40px auto;
+}
+
+#news.archive #contents .post {
+	background: url(../../img/common/bg-before-03.png) left top no-repeat;
+	padding: 40px;
+	margin-bottom: 40px;
+}
+
+#news.archive #contents .thumb {
+	width: 275px;
+	float: left;
+}
+
+#news.archive #contents .thumb img {
+	max-width: 255px;
+	width: 100%;
+	height: auto;
+}
+
+#news.archive .post-content {
+	margin-left: 290px;
+}
+
+#news .post-header {
+	position: relative;
+}
+
+#news .post-header h1 {
+	border-bottom: solid 1px #222;
+	margin-bottom: 15px;
+	padding-bottom: 15px;
+}
+
+#news .post-header h1 a {
+	font-size: 2rem;
+	transition: all .2s;
+}
+
+#news .post-header h1 a:hover {
+	color: #888;
+}
+
+#news .post-header time {
+	position: absolute;
+	right: 0;
+	bottom: 0;
+}
+
+#news.single .post-header {
+	margin-bottom: 40px;
+}
+
+#news.single .post-header h1 {
+	font-size: 2.8rem;
+	padding-bottom: 20px;
+}
+
+#news.single .post-content img {
+	max-width: 100%;
+	height: auto;
+}
+
+.post.single img {
+	margin: 30px auto;
+}
+
+.post.single img.aligncenter {
+	display: block;
+	text-align: center;
+}
+
+.notice {
+	background: #fff;
+	padding: 40px;
+	margin-bottom: 40px;
+}
+
+.notice h1 {
+	font-size: 2rem;
+	border-bottom: solid 1px #222;
+	margin-bottom: 15px;
+	padding-bottom: 15px;
+}
+
+.notice-txt {
+	border: solid 1px #eee;
+	font-size: 1.6rem;
+	text-align: center;
+	color: #555;
+	padding: 10px;
+}
+
+
+/*
+---------------------------------------
+events
+---------------------------------------
+*/
+
+#events #contents {
+	margin-bottom: 40px;
+}
+
+#events .ttl-box {
+	background: url(https://www.phads.jp/img/events/events-bg.html) center 80px repeat-x fixed;
+}
+
+#events .ttl-box.contest {
+	background: url(https://www.phads.jp/img/contest/contest-bg.html) center 80px repeat-x fixed;
+}
+
+#events .ttl-box .inner-box {
+	max-width: 1580px;
+	height: 360px;
+	margin: 0 auto;
+	text-align: left;
+	position: relative;
+}
+
+#events .ttl-box h1 {
+	padding: 40px 0 0 60px;
+}
+
+#events .ttl-box .read {
+	font-size: 1.3rem;
+	line-height: 1.6;
+	width: 320px;
+	margin: 10px 0 0 90px;
+}
+
+#events .ttl-box .photo {
+	line-height: .5;
+	position: absolute;
+	right: 10px;
+	bottom: 0;
+}
+
+.page-menu {
+	background: #b29d62;
+	color: #fff;
+	min-height: 70px;
+}
+
+.page-menu .inner-box {
+	max-width: 1580px;
+	margin: 0 auto;
+}
+
+.page-menu .inner-box ul {
+	display: table;
+	height: 70px;
+	border-collapse: collapse;
+	border-spacing: 0;
+	text-align: center;
+	float: left;
+}
+
+.page-menu .inner-box li {
+	display: table-cell;
+	position: relative;
+}
+
+.page-menu .inner-box li a {
+	display: block;
+	height: 70px;
+	line-height: 70px;
+	padding: 0 20px;
+	color: #fff;
+	white-space: nowrap;
+	transition: all .4s;
+}
+
+.page-menu .inner-box li a:hover {
+	background: #beac7a;
+}
+
+.page-menu .inner-box li ul {
+	display: block;
+	opacity: 0;
+	visibility: hidden;
+	height: auto;
+	padding: 10px 15px;
+	max-width: auto;
+	float: none;
+	background: rgba(255,255,255,.95);
+	position: absolute;
+	left: 0;
+	top: 60px;
+	border-radius: 8px;
+	box-shadow: 0 0 10px rgba(0,0,0,.15);
+	transition: all .4s;
+}
+
+.page-menu .inner-box li:hover ul {
+	opacity: 1;
+	visibility: visible;
+}
+
+.page-menu .inner-box li li {
+	display: block;
+	border-top: solid 1px #aaa;
+}
+
+.page-menu .inner-box li li:first-child {
+	border-top: none;
+}
+
+.page-menu .inner-box li li a {
+	color: #222;
+	height: auto;
+	line-height: 40px;
+	padding: 0 10px 0 20px;
+	text-align: left;
+	background: url(../../img/common/arrow-04.png) 5px center no-repeat;
+}
+
+.page-menu .inner-box li li a:hover {
+	text-decoration: underline;
+	background: url(../../img/common/arrow-04.png) 5px center no-repeat;
+}
+
+.page-menu .inner-box .select-box {
+	float: right;
+	white-space: nowrap;
+	text-align: right;
+}
+
+.page-menu .inner-box .select-box select {
+	-webkit-appearance: button;
+	-moz-appearance: button;
+	appearance: button;
+	background: #eee url(../../img/common/arrow-select.png) 95% center no-repeat;
+	padding: 0 4rem 0 1rem;
+	height: 40px;
+	line-height: 40px;
+	vertical-align: middle;
+	margin: 15px 0 0 5px;
+}
+
+@-moz-document url-prefix() { /* for firefox */
+	.page-menu .inner-box .select-box select {
+		background:none;
+		background-color: #fff;
+	}
+}
+
+/* single */
+
+#events.single .post {
+	max-width: 800px;
+	margin: 0 auto;
+	padding: 40px 0;
+}
+
+#events.single .post .post-header {
+	position: relative;
+	margin-bottom: 30px;
+	min-height: 80px;
+}
+
+#events.single .post h1 {
+	font-size: 2.8rem;
+	border-bottom: solid 1px #222;
+	padding-bottom: 15px;
+	margin-bottom: 15px;
+}
+
+#events.single .post .cat-list li a {
+	font-size: 1.2rem;
+}
+
+#events.single .post time {
+	position: absolute;
+	top: 6rem;
+	right: 0;
+}
+
+#events.single .post .post-content p {
+	margin: 20px 0;
+}
+
+#events.single .post .post-content p img {
+	max-width: 100%;
+	height: auto;
+}
+
+#events.single .post .post-content h1,
+#events.single .post .post-content h2,
+#events.single .post .post-content h3,
+#events.single .post .post-content h4,
+#events.single .post .post-content h5,
+#events.single .post .post-content h6 {
+	font-size: 2.2rem;
+	background: #ddd;
+	padding: 10px 20px;
+	margin: 40px 0 30px 0;
+	border-radius: 8px;
+}
+
+#events.single .post .post-content h3,
+#events.single .post .post-content h4,
+#events.single .post .post-content h5,
+#events.single .post .post-content h6 {
+	font-size: 1.8rem;
+}
+
+/* posts-nav */
+
+.posts-nav ul {
+	display: table;
+	table-layout: fixed;
+	width: 100%;
+	max-width: 1080px;
+	margin: 40px auto 80px auto;
+}
+
+.posts-nav ul li {
+	display: table-cell;
+	vertical-align: middle;
+	position: relative;
+}
+
+.posts-nav ul li a {
+	display: block;
+	padding: 10px 35px;
+}
+
+.posts-nav ul li.prev-link a:before {
+	content: '';
+	width: 20px;
+	height: 100%;
+	background: #222 url(../../img/common/arrow-08.png) center center no-repeat;
+	position: absolute;
+	left: 0;
+	top: 0;
+	transition: all .2s;
+}
+
+.posts-nav ul li.prev-link a:hover:before {
+	background: #b29d62 url(../../img/common/arrow-08.png) center center no-repeat;
+}
+
+.posts-nav ul li.back-link {
+	text-align: center;
+}
+
+.posts-nav ul li.back-link a {
+	display: inline-block;
+	width: 240px;
+	color: #fff;
+	background: #b29d62;
+	padding: 10px 0;
+	border-radius: 8px;
+	transition: all .2s;
+}
+
+.posts-nav ul li.back-link a:hover {
+	letter-spacing: 3px;
+	background: #222;
+}
+
+.posts-nav ul li.next-link a {
+	text-align: right;
+}
+
+.posts-nav ul li.next-link a:after {
+	content: '';
+	width: 20px;
+	height: 100%;
+	background: #222 url(../../img/common/arrow-02.png) center center no-repeat;
+	position: absolute;
+	right: 0;
+	top: 0;
+	transition: all .2s;
+}
+
+.posts-nav ul li.next-link a:hover:after {
+	background: #b29d62 url(../../img/common/arrow-02.png) center center no-repeat;
+}
+
+
+/*
+---------------------------------------
+ceo
+---------------------------------------
+*/
+
+#ceo #wrapper {
+}
+
+#ceo #header {
+	/* background: url(https://www.phads.jp/img/ceo/message-bg.png) center no-repeat fixed; */
+	background-size: cover;
+}
+
+#ceo #header h1 {
+	text-align: center;
+	padding: 60px 20px;
+}
+
+#ceo .message-box .txt {
+	text-align: left;
+	font-size: 1.9rem;
+	color: #fff;
+	margin: 30px 0;
+	line-height: 1.75;
+}
+
+#ceo .message-box .name {
+	text-align: right;
+}
+
+#ceo .history-box .history-header {
+	text-align: center;
+	padding: 40px 0;
+}
+
+#ceo .history-box .history-header h2 {
+	margin-top: 30px;
+	font-size: 4.2rem;
+	color: #222;
+    font-family: 'ヒラギノ明朝 ProN W3', 'Hiragino Mincho ProN', 'HG明朝E', 'ＭＳ Ｐ明朝', 'ＭＳ 明朝', serif;
+}
+
+#ceo .sec {
+	max-width: 1080px;
+	margin: 0 auto;
+	padding: 220px 0 80px 0;
+	background: url(../../img/ceo/history-bg.png) center top no-repeat;
+	position: relative;
+}
+
+#ceo .sec .period {
+	display: inline-block;
+	width: 110px;
+	text-align: center;
+	position: absolute;
+	left: 50%;
+	top: 75px;
+	margin-left: -55px;
+	padding: 10px 0 5px 0;
+	background: #fff;
+	border-bottom: solid 5px #000;
+}
+
+#ceo .sec .ttl {
+	height: 420px;
+	position: relative;
+}
+
+#ceo .sec .ttl .chapter {
+	display: inline-block;
+	background: #222;
+	color: #fff;
+	line-height: .5;
+	padding: 8px 16px;
+	margin-bottom: 30px;
+}
+
+#ceo .sec .ttl h3 {
+	width: 240px;
+	height: 220px;
+	background: #fff;
+	color: #222;
+	text-align: center;
+	z-index: 99999;
+	position: relative;
+}
+
+#ceo .sec .ttl h3 img {
+	margin-top: 50px;
+}
+
+#ceo .sec.sec-02 .ttl h3 img {
+	margin-top: 35px;
+}
+
+#ceo .sec.sec-05 .ttl h3 img {
+	margin-top: 75px;
+}
+
+#ceo .sec .ttl .photo {
+	position: absolute;
+	right: 0;
+	top: 0;
+}
+
+#ceo .sec .ttl .note {
+	font-size: 1.2rem;
+	line-height: 1.4;
+	position: absolute;
+	left: 0;
+	bottom: 15px;
+}
+
+#ceo .sec.sec-03 .ttl .note,
+#ceo .sec.sec-06 .ttl .note,
+#ceo .sec.sec-07 .ttl .note {
+	bottom: 0;
+}
+
+#ceo .sec .read .photo {
+	width: 700px;
+	float: left;
+}
+
+#ceo .sec .read h4 {
+	padding: 40px 0 30px 0;
+	font-size: 2.4rem;
+	font-family: 'ヒラギノ明朝 ProN W3', 'Hiragino Mincho ProN', 'HG明朝E', 'ＭＳ Ｐ明朝', 'ＭＳ 明朝', serif;
+}
+
+#ceo .sec .read.left-img h4,
+#ceo .sec .read.left-img .txt {
+	margin: 0 0 0 400px;
+}
+
+#ceo .sec .read.right-img h4,
+#ceo .sec .read.right-img .txt {
+	margin: 0 400px 0 0;
+}
+
+#ceo .sec-02 .ttl,
+#ceo .sec-04 .ttl,
+#ceo .sec-06 .ttl,
+#ceo .sec-07 .ttl {
+	text-align: right;
+}
+
+#ceo .sec-02 .ttl h3,
+#ceo .sec-04 .ttl h3,
+#ceo .sec-06 .ttl h3,
+#ceo .sec-07 .ttl h3 {
+	margin: 0 0 0 auto;
+	background: #222;
+}
+#ceo .sec-09 .ttl h3 {
+	background: #222;
+}
+
+#ceo .sec-02 .ttl .photo,
+#ceo .sec-04 .ttl .photo,
+#ceo .sec-06 .ttl .photo,
+#ceo .sec-07 .ttl .photo {
+	right: auto;
+	left: 0;
+}
+
+#ceo .sec-02 .ttl .note,
+#ceo .sec-04 .ttl .note,
+#ceo .sec-06 .ttl .note,
+#ceo .sec-07 .ttl .note {
+	left: auto;
+	right: 0;
+}
+
+#ceo .sec-02 .read .photo,
+#ceo .sec-04 .read .photo,
+#ceo .sec-06 .read .photo,
+#ceo .sec-07 .read .photo {
+	float: right;
+	text-align: right;
+}
+
+#ceo .sec-07 .event-box {
+	margin: 40px 0;
+	text-align: center;
+}
+
+#ceo .sec-07 .event-box p {
+	margin: 10px 10px 20px 10px;
+}
+
+#ceo .sec-fin {
+	max-width: 100%;
+	text-align: center;
+}
+
+#ceo .sec-fin h2 {
+	max-width: 850px;
+	margin: 0 auto 40px auto;
+	padding: 40px 0 15px 0;
+	background: #fff;
+	border-bottom: solid 5px #e62e2e;
+}
+
+#ceo .sec-fin .photo {
+	text-align: left;
+	line-height: .5;
+	background: url(../../img/ceo/history-img-bg.png) center bottom repeat-x;
+	overflow: hidden;
+}
+
+#ceo .sec-fin .photo img {
+	position: relative;
+	left: 50%;
+	margin-left: -750px;
+}
+
+#ceo .officers-box {
+	padding-bottom: 60px;
+	background: url(../../img/ceo/officers-bg.png) center bottom repeat-x;
+}
+
+#ceo .officers-box h2 {
+	text-align: center;
+	max-width: 440px;
+	margin: 0 auto;
+	padding: 40px 0 15px 0;
+	background: #fff;
+	border-bottom: solid 5px #e62e2e;
+}
+
+#ceo .officers-box p.read {
+	max-width: 620px;
+	margin: 0 auto;
+	padding: 20px 0 0 0;
+	text-align: center;
+}
+
+#ceo .officers-box .bnr-set {
+	padding: 40px 20px 0 20px;
+	background: transparent;
+}
+
+#ceo .officers-box .more-04 {
+	max-width: 600px;
+	margin: 0 auto;
+	background: #fff;
+}
+
+#ceo .vision-box h2 {
+	text-align: center;
+	max-width: 370px;
+	margin: 0 auto;
+	padding: 60px 0 15px 0;
+	border-bottom: solid 5px #e62e2e;
+}
+
+#ceo .vision-box .inner-box {
+	max-width: 1580px;
+	margin: 40px auto;
+	padding-bottom: 60px;
+	background: #f3f3f3 url(../../img/ceo/vision-bg.png) center bottom no-repeat;
+	text-align: center;
+}
+
+#ceo .vision-box .inner-box h3 {
+	padding: 50px 0 40px 0;
+}
+
+#ceo .vision-box .inner-box p {
+	max-width: 1400px;
+	margin: 0 auto;
+	text-align: left;
+}
+
+#ceo .vision-box .inner-box p.name {
+	text-align: right;
+	margin-top: 1rem;
+}
+
+#ceo .vision-box .inner-box p.name strong {
+	font-weight: normal;
+	font-size: 1.8rem;
+}
+
+#ceo .vision-box .bnr-set {
+	padding: 0 20px 80px 20px;
+}
+
+
+/*
+---------------------------------------
+officers
+---------------------------------------
+*/
+
+#officers #header {
+	background: url(https://www.phads.jp/img/officers/officers-bg.html) center 80px repeat fixed;
+}
+
+#officers .officers-box:before {
+	top: 0;
+}
+
+#officers #header h1 {
+	text-align: center;
+	padding: 60px 20px;
+}
+
+#officers nav.page-menu {
+	background: #b29d62;
+}
+
+#officers nav.page-menu ul {
+	display: table;
+	height: 70px;
+	border-collapse: collapse;
+	border-spacing: 0;
+	text-align: center;
+	margin: 0 auto;
+}
+
+#officers nav.page-menu li {
+	display: table-cell;
+}
+
+#officers nav.page-menu li a {
+	display: block;
+	height: 70px;
+	padding: 0 20px;
+	font-size: 1.6rem;
+	line-height: 70px;
+	color: #fff;
+	transition: all .4s;
+}
+
+#officers nav.page-menu li a:hover {
+	background: #beac7a;
+}
+
+#officers .officers-box {
+	padding-bottom: 0;
+}
+
+#officers .officers-box .sec {
+	margin-bottom: 0;
+	padding-bottom: 90px;
+}
+
+#officers .officers-box .sec:before,
+#officers .officers-box .sec:after {
+	content: '';
+	position: absolute;
+}
+
+#officers .officers-box .sec:before {
+	width: 450px;
+	height: 450px;
+	background: url(../../img/common/bg-before-02.png) left top no-repeat;
+	left: 0;
+	top: 0;
+}
+
+#officers .officers-box .sec:after {
+	width: 300px;
+	height: 300px;
+	background: url(../../img/common/bg-after-02.png) left top no-repeat;
+	right: 0;
+	bottom: 0;
+}
+
+#officers .officers-box h2 {
+	background: #222;
+	text-align: center;
+	padding: 10px;
+	margin-bottom: 40px;
+	position: relative;
+}
+
+#officers .officers-box .info-box {
+	margin-bottom: 80px;
+	min-height: 480px;
+}
+
+#officers .officers-box .read dt {
+	font-size: 2.8rem;
+	font-family: 'ヒラギノ明朝 ProN W3', 'Hiragino Mincho ProN', 'HG明朝E', 'ＭＳ Ｐ明朝', 'ＭＳ 明朝', serif;
+	margin-bottom: 5px;
+}
+
+#officers .officers-box .read dt strong {
+	font-weight: normal;
+	font-size: 3rem;
+	color: #e62e2e;
+}
+
+#officers .officers-box .sec.officer-02 .read,
+#officers .officers-box .sec.officer-04 .read {
+	padding-top: 45px;
+}
+
+#officers .officers-box .sec.officer-02 figure,
+#officers .officers-box .sec.officer-04 figure {
+	top: 0;
+	bottom: auto;
+}
+
+#officers .officers-box .interview-box {
+	position: relative;
+}
+
+#officers .officers-box .interview-box h4 {
+	width: 440px;
+	text-align: center;
+	padding: 10px 0;
+	margin-bottom: 80px;
+	border-top: solid 1px #222;
+	border-bottom: solid 1px #222;
+}
+
+#officers .officers-box .officer-02 .interview-box h4,
+#officers .officers-box .officer-04 .interview-box h4 {
+	margin-bottom: 40px;
+}
+
+#officers .officers-box .interview-box .photo-01,
+#officers .officers-box .interview-box .photo-02,
+#officers .officers-box .interview-box .photo-03 {
+	line-height: .5;
+	margin-bottom: 40px;
+}
+
+#officers .officers-box .officer-01 .interview-box .photo-01,
+#officers .officers-box .officer-03 .interview-box .photo-01,
+#officers .officers-box .officer-05 .interview-box .photo-01 {
+	position: absolute;
+	top: 0;
+	right: 0;
+}
+
+#officers .officers-box .interview-box dl {
+	position: relative;
+}
+
+#officers .officers-box .interview-box .sec-01,
+#officers .officers-box .interview-box .sec-03 {
+	background: #f3f3f3;
+	margin-bottom: 40px;
+}
+
+#officers .officers-box .interview-box dl {
+	width: 540px;
+}
+
+#officers .officers-box .officer-01 .interview-box dl.sec-01,
+#officers .officers-box .officer-01 .interview-box dl.sec-03,
+#officers .officers-box .officer-03 .interview-box dl.sec-01,
+#officers .officers-box .officer-03 .interview-box dl.sec-03,
+#officers .officers-box .officer-05 .interview-box dl.sec-01,
+#officers .officers-box .officer-05 .interview-box dl.sec-03 {
+	width: 620px;
+}
+
+#officers .officers-box .officer-01 .interview-box dl.sec-02,
+#officers .officers-box .officer-01 .interview-box dl.sec-04,
+#officers .officers-box .officer-03 .interview-box dl.sec-02,
+#officers .officers-box .officer-03 .interview-box dl.sec-04,
+#officers .officers-box .officer-05 .interview-box dl.sec-02,
+#officers .officers-box .officer-05 .interview-box dl.sec-04 {
+	width: 460px;
+}
+
+#officers .officers-box .interview-box dt {
+	display: inline-block;
+	line-height: 40px;
+	font-size: 1.8rem;
+	background: #999;
+	color: #fff;
+	font-family: 'ヒラギノ明朝 ProN W3', 'Hiragino Mincho ProN', 'HG明朝E', 'ＭＳ Ｐ明朝', 'ＭＳ 明朝', serif;
+	margin-left: 40px;
+	padding: 0 20px;
+}
+
+#officers .officers-box .interview-box .sec-01 dt,
+#officers .officers-box .interview-box .sec-03 dt {
+	background: #222;
+}
+
+#officers .officers-box .interview-box dd {
+	padding: 40px;
+}
+
+#officers .officers-box .officer-01 .interview-box .pos-box,
+#officers .officers-box .officer-03 .interview-box .pos-box,
+#officers .officers-box .officer-05 .interview-box .pos-box {
+	width: 620px;
+	position: absolute;
+	right: 0;
+	top: 360px;
+}
+
+#officers .officers-box .officer-02 .interview-box .pos-box,
+#officers .officers-box .officer-04 .interview-box .pos-box {
+	position: absolute;
+	right: 0;
+	top: 0;
+}
+
+#officers .officers-box .officer-01 .interview-box .sec-02,
+#officers .officers-box .officer-03 .interview-box .sec-02,
+#officers .officers-box .officer-05 .interview-box .sec-02 {
+	margin-left: 160px;
+}
+
+#officers .officers-box .interview-box .sign {
+	font-size: 6rem;
+	font-family: 'Lato', sans-serif;
+	color: #f3f3f3;
+	position: absolute;
+	right: 0;
+	bottom: 0;
+}
+
+#officers .officers-box .interview-box .photo-01 img {
+	opacity: 0;
+	transition: all .4s;
+	transition-delay: .2s;
+}
+
+#officers .officers-box .interview-box .photo-02 img {
+	opacity: 0;
+	transition: all .4s;
+	transition-delay: .6s;
+}
+#officers .officers-box .interview-box .photo-03 img {
+	opacity: 0;
+	transition: all .4s;
+	transition-delay: .6s;
+	width: 620px;
+	margin-right: 0;
+	margin-left: auto;
+	display: block;
+	padding-bottom: 120px;
+	margin-top: -60px;
+}
+
+#officers .officers-box .interview-box.scroll-in .photo-01 img,
+#officers .officers-box .interview-box.scroll-in .photo-02 img,
+#officers .officers-box .interview-box.scroll-in .photo-03 img {
+	opacity: 1;
+}
+
+#officers .bnr-set {
+	background: #f3f3f3;
+}
+
+
+/*
+---------------------------------------
+brand
+---------------------------------------
+*/
+
+#brand #header {
+	background: url(https://www.phads.jp/img/brand/brand-bg.html) center 80px repeat fixed;
+}
+
+#brand #header h1 {
+	text-align: center;
+	padding: 60px 20px;
+}
+
+#brand .news-box {
+	max-width: 1080px;
+	margin: 40px auto;
+}
+
+#brand .news-box .news-content {
+	width: 710px;
+	height: 140px;
+	float: left;
+	border-top: solid 1px #222;
+	border-bottom: solid 1px #222;
+	padding: 20px 0;
+}
+
+#brand .news-box .news-content header {
+	width: 240px;
+	background: #b29d62;
+	color: #fff;
+	text-align: center;
+	height: 100%;
+	float: left;
+}
+
+#brand .news-box .news-content header h2 {
+	font-size: 2.4rem;
+	font-family: 'ヒラギノ明朝 ProN W3', 'Hiragino Mincho ProN', 'HG明朝E', 'ＭＳ Ｐ明朝', 'ＭＳ 明朝', serif;
+	letter-spacing: 3px;
+	padding: 40px 5px 5px 5px;
+}
+
+#brand .news-box .news-content header .more-05 {
+	text-align: center;
+}
+
+#brand .news-box .news-content header .more-05 a {
+	padding: 0 30px;
+	line-height: 24px;
+	border-radius: 12px;
+}
+
+#brand .news-box .news-content ul {
+	margin-left: 270px;
+	height: 100%;
+	overflow: auto;
+}
+
+#brand .news-box .news-content li {
+	background: url(../../img/common/arrow-04.png) left center no-repeat;
+	padding-left: 20px;
+}
+
+#brand .news-box .news-content li.notice-txt {
+	background: none;
+	font-size: 1.4rem;
+}
+
+#brand .news-box .news-content li a {
+	display: block;
+	padding: 6px 0;
+	font-size: 1.3rem;
+	line-height: 1.5;
+	text-decoration: underline;
+}
+
+#brand .news-box .news-content li img {
+	height: 40px;
+	width: auto;
+	display: block;
+	float: left;
+	margin-right: 10px;
+}
+
+#brand .news-box .news-content ul a time {
+	display: inline-block;
+	font-size: 1.1rem;
+	width: 8rem;
+}
+
+#brand .news-box .bnr {
+	width: 350px;
+	height: 180px;
+	float: right;
+	background: url(https://www.phads.jp/img/brand/brand-bg.html) left center no-repeat;
+	color: #fff;
+}
+
+#brand .news-box .bnr h2 {
+	margin: 35px 30px 20px 30px;
+}
+
+#brand .news-box .bnr p a {
+	display: block;
+	color: #fff;
+	margin: 0 30px;
+	position: relative;
+}
+
+#brand .news-box .bnr p a:after {
+	content: '';
+	width: 40px;
+	height: 41px;
+	display: block;
+	background: url(../../img/common/arrow-09.png) right center no-repeat;
+	position: absolute;
+	bottom: 5px;
+	right: 0;
+	transition: all .2s;
+}
+
+#brand .news-box .bnr:hover p a:after {
+	background: #b29d62 url(../../img/common/arrow-09.png) right center no-repeat;
+}
+
+/* shoplist-box */
+
+#brand .shoplist-box {
+	max-width: 1100px;
+	margin: 80px auto;
+}
+
+#brand .shoplist-box header.ttl {
+	margin: 0 10px;
+	text-align: center;
+}
+
+#brand .shoplist-box header.ttl h2 {
+	background: #222;
+	padding: 20px;
+}
+
+#brand .shoplist-box header.ttl nav {
+	background: #b29d62;
+}
+
+#brand .shoplist-box header.ttl ul {
+	display: table;
+	height: 70px;
+	border-collapse: collapse;
+	border-spacing: 0;
+	text-align: center;
+	margin: 0 auto;
+}
+
+#brand .shoplist-box header.ttl li {
+	display: table-cell;
+}
+
+#brand .shoplist-box header.ttl li a {
+	display: block;
+	height: 70px;
+	padding: 0 20px;
+	font-size: 1.6rem;
+	line-height: 70px;
+	color: #fff;
+	transition: all .4s;
+}
+
+#brand .shoplist-box header.ttl li a:hover {
+	background: #beac7a;
+}
+
+/* shoplist */
+
+#brand .shoplist-box .shoplist {
+	margin: 60px 0;
+}
+
+#brand .shoplist-box .shoplist header {
+	border-bottom: solid 1px #222;
+	margin: 0 10px 20px 10px;
+}
+
+#brand .shoplist-box .shoplist header h2 {
+	width: 285px;
+	float: left;
+	line-height: .5;
+}
+
+#brand .shoplist-box .shoplist header p {
+	margin-left: 285px;
+	padding-top: 25px;
+}
+
+#brand .shoplist-box .shoplist ul {
+	max-width: 1100px;
+}
+
+#brand .shoplist-box .shoplist li {
+	width: 25%;
+	float: left;
+}
+
+#brand .shoplist-box .shoplist li .inner-box {
+	background: #f3f3f3;
+	margin: 10px;
+	padding-bottom: 10px;
+	position: relative;
+}
+
+#brand .shoplist-box .shoplist li .inner-box figure {
+	line-height: .5;
+}
+
+#brand .shoplist-box .shoplist li .inner-box h3 {
+	font-size: 1.6rem;
+	line-height: 1.6;
+	margin: 0 10px 10px 10px;
+	padding: 10px 0;
+	border-bottom: solid 1px #555;
+}
+
+#brand .shoplist-box .shoplist li .inner-box p {
+	margin: 10px;
+}
+
+#brand .shoplist-box .shoplist li .inner-box figure img {
+	width: 100%;
+	max-width: 255px;
+	height: auto;
+}
+
+#brand .shoplist-box .shoplist li .inner-box .tw-icon {
+	display: inline-block;
+	width: 24px;
+	height: 24px;
+	background: #999;
+	border-radius: 50%;
+	position: absolute;
+	right: 15px;
+	bottom: 20px;
+	transition: all .2s;
+}
+
+#brand .shoplist-box .shoplist li .inner-box .tw-icon:hover {
+	background: #00aced;
+}
+
+#brand .shoplist-box .shoplist li .inner-box .tw-icon img {
+	opacity: 1;
+}
+
+#brand .shoplist-box .shoplist .link-list {
+	padding: 5px 5px 0 5px;
+}
+
+#brand .shoplist-box .shoplist .link-list li {
+	width: 50%;
+	text-align: center;
+}
+
+#brand .shoplist-box .shoplist .link-list li a {
+	display: block;
+	font-size: 1.2rem;
+	line-height: 24px;
+	color: #fff;
+	background: #999;
+	margin: 0 5px 10px 5px;
+	border-radius: 4px;
+	transition: all .4s;
+}
+
+#brand .shoplist-box .shoplist .link-list li.tabelog a {
+	background: #82ad24;
+}
+
+#brand .shoplist-box .shoplist .link-list li.gurunavi a {
+	background: #f18e18;
+}
+
+#brand .shoplist-box .shoplist .link-list li.hotpepper a {
+	background: #d0111b;
+}
+
+#brand .shoplist-box .shoplist .link-list li a:hover {
+	background: #222;
+}
+
+
+/*
+---------------------------------------
+vision
+---------------------------------------
+*/
+
+#vision #header {
+	background: url(https://www.phads.jp/img/vision/vision-bg.html) center 80px repeat fixed;
+}
+
+#vision #header h1 {
+	text-align: center;
+	padding: 60px 20px;
+}
+
+#vision .cont-01 {
+	max-width: 960px;
+	margin: 40px auto 0 auto;
+	padding-bottom: 80px;
+	background: url(https://www.phads.jp/img/vision/vision-border.html) center top repeat-y;
+}
+
+#vision .cont-01 .logo {
+	text-align: center;
+}
+
+#vision .cont-01 .copy {
+	width: 50%;
+	position: relative;
+	margin-top: 40px;
+}
+
+#vision .cont-01 .copy h2 {
+	margin-right: 80px;
+	margin-bottom: 20px;
+}
+
+#vision .cont-01 .copy p {
+	margin-right: 80px;
+}
+
+#vision .cont-01 li {
+	width: 50%;
+	padding-top: 60px;
+	margin-top: 40px;
+	position: relative;
+}
+
+#vision .cont-01 li h2 {
+	margin-left: 80px;
+	background: #e62e2e;
+	color: #fff;
+	line-height: 36px;
+	font-size: 1.8rem;
+	letter-spacing: 2px;
+	text-align: center;
+	margin-bottom: 20px;
+}
+
+#vision .cont-01 li p {
+	margin-left: 80px;
+}
+
+#vision .cont-01 li p strong {
+	display: inline-block;
+	margin: 10px 0;
+	font-weight: normal;
+	color: #e62e2e;
+	border: solid 1px #e62e2e;
+	padding: 5px 20px;
+}
+
+#vision .cont-01 .vision-01,
+#vision .cont-01 .vision-03,
+#vision .cont-01 .vision-05,
+#vision .cont-01 .vision-07 {
+	float: right;
+}
+
+#vision .cont-01 .vision-01:before,
+#vision .cont-01 .vision-03:before,
+#vision .cont-01 .vision-05:before,
+#vision .cont-01 .vision-07:before {
+	content: '';
+	width: 496px;
+	height: 32px;
+	background: url(https://www.phads.jp/img/vision/vision-bg-right.html) left top no-repeat;
+	position: absolute;
+	left: -16px;
+	top: 0;
+}
+
+#vision .cont-01 .copy,
+#vision .cont-01 .vision-02,
+#vision .cont-01 .vision-04,
+#vision .cont-01 .vision-06 {
+	float: left;
+}
+
+#vision .cont-01 .vision-02:before,
+#vision .cont-01 .vision-04:before,
+#vision .cont-01 .vision-06:before {
+	content: '';
+	width: 496px;
+	height: 32px;
+	background: url(https://www.phads.jp/img/vision/vision-bg-left.html) left top no-repeat;
+	position: absolute;
+	right: -16px;
+	top: 0;
+}
+
+#vision .cont-01 .vision-02 h2,
+#vision .cont-01 .vision-02 p,
+#vision .cont-01 .vision-04 h2,
+#vision .cont-01 .vision-04 p,
+#vision .cont-01 .vision-06 h2,
+#vision .cont-01 .vision-06 p {
+	margin-left: 0;
+	margin-right: 80px;
+}
+
+#vision .cont-02 {
+	min-height: 620px;
+	background: #f3f3f3 url(https://www.phads.jp/img/vision/vision-img.html) center bottom no-repeat;
+	text-align: center;
+}
+
+#vision .cont-02 h2 {
+	padding-top: 80px;
+}
+
+#vision .msg-bnr {
+	margin: 0 auto 40px auto;
+}
+
+
+/*
+---------------------------------------
+company
+---------------------------------------
+*/
+
+#company #wrapper {
+	background: #f3f3f3;
+}
+
+#company #header {
+	background: url(https://www.phads.jp/img/company/company-bg.html) center 80px repeat fixed;
+	height: 280px;
+}
+
+#company #header h1 {
+	text-align: center;
+	padding: 60px 20px;
+}
+
+#company #contents {
+	max-width: 1080px;
+	margin: 40px auto;
+}
+
+#company #contents section {
+	margin-bottom: 80px;
+}
+
+#company #contents .message {
+	width: 100%;
+	height: 515px;
+	background: url(https://www.phads.jp/img/company/company-mes-bg.html) center top no-repeat;
+	text-align: center;
+}
+
+#company #contents .message img {
+	padding-top: 200px;
+}
+
+#company #contents .guideline {
+	display: table;
+	table-layout: fixed;
+	width: 100%;
+}
+
+#company #contents .guideline li {
+	display: table-cell;
+	text-align: center;
+	background: url(../../img/common/bg-before-03.png) left top no-repeat;
+}
+
+#company #contents .guideline .inner-box {
+	margin: 45px;
+	position: relative;
+}
+
+#company #contents .guideline h3 {
+	max-width: 270px;
+	margin: 0 auto 15px auto;
+	text-align: left;
+}
+
+#company #contents .guideline figure {
+	max-width: 270px;
+	margin: 0 auto;
+	line-height: .5;
+}
+
+#company #contents .guideline p {
+	position: absolute;
+	bottom: 0;
+	left: 0;
+	width: 100%;
+	background: rgba(255,255,255,.8);
+	height: 70px;
+	line-height: 70px;
+	font-size: 2rem;
+	font-family: 'ヒラギノ明朝 ProN W3', 'Hiragino Mincho ProN', 'HG明朝E', 'ＭＳ Ｐ明朝', 'ＭＳ 明朝', serif;
+	white-space: nowrap;
+}
+
+.meaning-box {
+	text-align: center;
+}
+
+.meaning-box .copy {
+	font-size: 1.8rem;
+	font-family: 'ヒラギノ明朝 ProN W3', 'Hiragino Mincho ProN', 'HG明朝E', 'ＭＳ Ｐ明朝', 'ＭＳ 明朝', serif;
+	margin: 20px 0;
+}
+
+.meaning-box ul {
+	display: table;
+	table-layout: fixed;
+	width: 100%;
+	max-width: 1000px;
+	margin: 0 auto 40px auto;
+	padding-top: 135px;
+	background: url(https://www.phads.jp/img/company/company-phads-bg.html) center top no-repeat;
+}
+
+.meaning-box ul li {
+	display: table-cell;
+}
+
+.meaning-box li img {
+	margin-bottom: 15px;
+}
+
+/*
+---------------------------------------
+senstage
+---------------------------------------
+*/
+
+#senstage #wrapper {
+	background: #f3f3f3;
+}
+
+#senstage #header {
+	background: url(https://www.phads.jp/img/senstage/senstage-bg.html) center 80px no-repeat fixed;
+	height: 280px;
+}
+
+#senstage #header h1 {
+	text-align: center;
+	padding: 60px 20px;
+}
+
+#senstage #contents {
+	max-width: 1080px;
+	margin: 40px auto;
+}
+
+#senstage #contents section {
+	margin-bottom: 80px;
+}
+
+#senstage #contents section .table-01 td img{
+    width: 153px;
+    vertical-align: middle;
+}
+
+#senstage #contents .message {
+	width: 100%;
+	height: 515px;
+	background: url(https://www.phads.jp/img/company/company-mes-bg.html) center top no-repeat;
+	text-align: center;
+}
+
+#senstage #contents .message img {
+	padding-top: 200px;
+}
+
+#senstage #contents .guideline {
+	display: table;
+	table-layout: fixed;
+	width: 100%;
+}
+
+#senstage #contents .guideline li {
+	display: table-cell;
+	text-align: center;
+	background: url(../../img/common/bg-before-03.png) left top no-repeat;
+}
+
+#senstage #contents .guideline .inner-box {
+	margin: 45px;
+	position: relative;
+}
+
+#senstage #contents .guideline h3 {
+	max-width: 270px;
+	margin: 0 auto 15px auto;
+	text-align: left;
+}
+
+#senstage #contents .guideline figure {
+	max-width: 270px;
+	margin: 0 auto;
+	line-height: .5;
+}
+
+#senstage #contents .guideline p {
+	position: absolute;
+	bottom: 0;
+	left: 0;
+	width: 100%;
+	background: rgba(255,255,255,.8);
+	height: 70px;
+	line-height: 70px;
+	font-size: 2rem;
+	font-family: 'ヒラギノ明朝 ProN W3', 'Hiragino Mincho ProN', 'HG明朝E', 'ＭＳ Ｐ明朝', 'ＭＳ 明朝', serif;
+	white-space: nowrap;
+}
+
+/*
+---------------------------------------
+partner
+---------------------------------------
+*/
+
+#partner #wrapper {
+	background: #f3f3f3;
+}
+
+#partner #header {
+	background: url(https://www.phads.jp/img/partner/partner-bg.html) center 80px no-repeat fixed;
+	height: 280px;
+}
+
+#partner #header h1 {
+	text-align: center;
+	padding: 60px 20px;
+}
+
+#partner #contents {
+	max-width: 1080px;
+	margin: 40px auto;
+}
+
+#partner #contents section {
+	margin-bottom: 80px;
+}
+
+#partner #contents .copy {
+	margin-bottom: 80px;
+}
+
+#partner #contents .txt {
+	text-align: center;
+}
+
+#partner #contents .partner-list {
+	margin: 60px 0 80px 0;
+}
+
+#partner #contents .partner-list li {
+	width: 50%;
+	float: left;
+	background: url(../../img/common/bg-before-06.png) 40px top no-repeat;
+	text-align: center;
+}
+
+#partner #contents .partner-list .inner-box {
+	max-width: 860px;
+	margin: 0 auto 15px auto;
+	padding: 45px 0;
+}
+
+#partner #contents .partner-list h3 {
+	text-align: left;
+	font-family: 'ヒラギノ明朝 ProN W3', 'Hiragino Mincho ProN', 'HG明朝E', 'ＭＳ Ｐ明朝', 'ＭＳ 明朝', serif;
+	font-size: 1.8rem;
+	line-height: 40px;
+	white-space: nowrap;
+	margin-bottom: 15px;
+}
+
+#partner #contents .partner-list h3 .num {
+	display: inline-block;
+	width: 40px;
+	height: 40px;
+	text-align: center;
+	background: #000;
+	color: #fff;
+	margin-right: 10px;
+}
+
+#partner #contents .partner-list h4 {
+	font-size: 1.6rem;
+	margin: 20px 0 15px 0;
+}
+
+#partner #contents .partner-list figure {
+	margin: 0 auto;
+	line-height: .5;
+}
+
+#partner #contents .partner-list p {
+	text-align: left;
+}
+
+
+/*
+---------------------------------------
+real_estate
+---------------------------------------
+*/
+
+#real_estate #wrapper {
+	background: #f3f3f3;
+}
+
+#real_estate #header {
+	background: url(https://www.phads.jp/img/real_estate/real_estate-bg.html) center 80px repeat fixed;
+}
+
+#real_estate #header h1 {
+	text-align: center;
+	padding: 60px 20px;
+}
+
+#real_estate .cont-01 {
+	padding-bottom: 40px;
+}
+
+#real_estate .cont-01 .sec-01 {
+	max-width: 920px;
+	margin: 40px auto 80px auto;
+	text-align: center;
+}
+
+#real_estate .cont-01 .sec-01 h2 {
+	margin-bottom: 40px;
+}
+
+#real_estate .cont-01 .sec-01 li {
+	width: 33.3333%;
+	float: left;
+	padding-bottom: 10px;
+}
+
+#real_estate .cont-01 .sec-02 {
+	max-width: 920px;
+	margin: 40px auto;
+	background: url(../../img/common/bg-after-03.png) right bottom no-repeat;
+	position: relative;
+}
+
+#real_estate .cont-01 .sec-02:after {
+	content: 'phads is looking for real estate';
+	font-family: 'ヒラギノ明朝 ProN W3', 'Hiragino Mincho ProN', 'HG明朝E', 'ＭＳ Ｐ明朝', 'ＭＳ 明朝', serif;
+	position: absolute;
+	right: 40px;
+	bottom: 35px;
+}
+
+#real_estate .cont-01 .sec-02 h2 {
+	max-width: 460px;
+	border-top: solid 1px#222;
+	border-bottom: solid 1px#222;
+	padding: 20px 0;
+	margin-bottom: 40px;
+	text-align: center;
+}
+
+#real_estate .cont-01 .sec-02 p.read {
+	background: #fff;
+	padding: 40px 100px 40px 40px;
+	margin-right: 380px;
+}
+
+#real_estate .cont-01 .sec-02 p.photo {
+	position: absolute;
+	right: 40px;
+	top: 0px;
+}
+
+#real_estate .cont-02 {
+	background: #fff;
+	padding: 60px 0;
+}
+
+#real_estate .cont-02 .inner-box {
+	max-width: 1420px;
+	margin: 0 auto;
+}
+
+#real_estate .cont-02 .inner-box dl {
+	margin-bottom: 15px;
+}
+
+#real_estate .cont-02 .inner-box dt {
+	font-size: 1.6rem;
+	border-bottom: solid 1px #ddd;
+	padding-bottom: 5px;
+	margin-bottom: 20px;
+}
+
+#real_estate .cont-02 .inner-box dd strong {
+	display: inline-block;
+	width: 15rem;
+	margin: 0 5px 5px 0;
+	background: #999;
+	color: #fff;
+	font-size: 1.3rem;
+	font-weight: normal;
+	text-align: center;
+}
+
+#real_estate .cont-03 {
+	background: #fff;
+	padding: 60px 0;
+}
+
+#real_estate .cont-03 .inner-box {
+	max-width: 1420px;
+	margin: 0 auto;
+}
+
+#real_estate .cont-03 li {
+	padding: 40px 0 40px 40px;
+	background: url(../../img/common/bg-before-05.png) left top no-repeat;
+}
+
+#real_estate .cont-03 li figure {
+	width: 320px;
+	float: left;
+}
+
+#real_estate .cont-03 li figure img {
+	max-width: 90%;
+	height: auto;
+}
+
+#real_estate .cont-03 li .read {
+	margin-left: 320px;
+}
+
+#real_estate .cont-03 li .read .date {
+	display: inline-block;
+	background: #f3f3f3;
+	color: #555;
+	line-height: 3rem;
+	padding: 0 15px;
+	border-radius: 4px;
+}
+
+#real_estate .cont-03 li .read h3 {
+	font-size: 2rem;
+	border-bottom: solid 1px #222;
+	padding: 20px 0;
+	margin-bottom: 20px;
+}
+
+
+/*
+---------------------------------------
+contact
+---------------------------------------
+*/
+
+#contact #header {
+	background: url(https://www.phads.jp/img/contact/contact-bg.html) center 80px repeat fixed;
+	height: 280px;
+}
+
+#contact #header h1 {
+	text-align: center;
+	padding: 60px 20px;
+}
+
+#contact #contents {
+	max-width: 1080px;
+	margin: 30px auto;
+	border-top: solid 1px #222;
+}
+
+#contact #contents .copy {
+	text-align: center;
+	font-size: 2rem;
+	padding: 40px;
+}
+
+#contact .cont-01 p {
+	font-size: 1.6rem;
+	text-align: center;
+	margin: 20px 0;
+}
+
+#contact .cont-01 ul {
+	display: table;
+	table-layout: fixed;
+	width: 100%;
+	margin-bottom: 60px;
+}
+
+#contact .cont-01 ul li {
+	display: table-cell;
+	text-align: center;
+	vertical-align: top;
+}
+
+#contact .cont-02 {
+	padding-bottom: 40px;
+}
+
+#contact .cont-02 ul.attention {
+	margin: 40px 0;
+}
+
+#contact .cont-02 ul.attention li:before {
+	content: '';
+	display: inline-block;
+	width: 1.2rem;
+	height: 1.2rem;
+	background: #b29d62;
+	margin-right: 8px;
+}
+
+#contact table {
+	margin-bottom: 40px;
+}
+
+#contact h3 {
+	font-size: 1.8rem;
+	margin-bottom: 20px;
+}
+
+#contact .pp-box {
+	background: #f3f3f3;
+	padding: 30px;
+	height: 200px;
+	overflow: auto;
+}
+
+#contact .pp-box p {
+	margin: 0 0 20px 0;
+}
+
+#contact .pp-box dt:before {
+	content: '';
+	display: inline-block;
+	width: 1.2rem;
+	height: 1.2rem;
+	background: #555;
+	margin-right: 8px;
+}
+
+#contact .pp-box dd {
+	font-size: 1.3rem;
+	margin: 0 0 20px 0;
+}
+
+#contact .pp-box ul {
+	margin: 10px 0 20px 20px;
+}
+
+#contact .pp-box li {
+	list-style: disc;
+}
+
+#contact .pp-check {
+	text-align: center;
+	margin: 20px 0;
+}
+
+#contact .submit {
+	text-align: center;
+	margin: 40px 0;
+}
+
+#contact .submit input {
+	font-size: 1.8rem;
+	background: #222;
+	color: #fff;
+	letter-spacing: 2px;
+	padding: 10px 50px;
+	border: none;
+	border-radius: 4px;
+	cursor: pointer;
+	transition: all .2s;
+}
+
+#contact .submit input:hover {
+	background: #b29d62;
+}
+
+table .wpcf7-list-item {
+	display: block;
+}
+
+table span.wpcf7-not-valid-tip {
+	color: #e62e2e;
+	margin-top: 5px;
+}
+
+.pp-check span.wpcf7-not-valid-tip {
+	color: #e62e2e;
+	display: inline-block;
+}
+
+.pp-check .wpcf7-list-item-label {
+	font-size: 1.8rem;
+}
+
+.wpcf7-response-output {
+	text-align: center;
+}
+
+div.wpcf7-validation-errors {
+	border: solid 1px #e62e2e !important;
+}
+
+/* thanks */
+
+.thanks-box {
+	text-align: center;
+	margin: 60px 0;
+}
+
+.thanks-box p {
+	margin: 40px 0;
+	font-size: 1.6rem;
+}
+
+.thanks-box .back-btn a {
+	display: inline-block;
+	font-size: 1.8rem;
+	line-height: 40px;
+	padding: 0 30px 0 50px;
+	background: #b29d62 url(../../img/common/arrow-08.png) 15px center no-repeat;
+	color: #fff;
+	transition: all .4s;
+}
+
+.thanks-box .back-btn a:hover {
+	background: #000 url(../../img/common/arrow-08.png) 15px center no-repeat;
+}
