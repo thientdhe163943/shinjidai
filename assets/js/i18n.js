@@ -6,6 +6,8 @@
  */
 (function () {
   'use strict';
+  // thư mục gốc của site, suy từ đường dẫn của chính file này (để tìm img-vi/ từ mọi trang)
+  var SITE_ROOT = ((document.currentScript && document.currentScript.src) || '').replace(/assets\/js\/i18n\.js(\?.*)?$/, '');
 
   // ---------- Từ điển: tiếng Nhật -> tiếng Việt (so khớp nguyên cụm, đã gộp khoảng trắng) ----------
   var VI = {
@@ -349,6 +351,7 @@
     'img/bana-08.png',
     'img/ceo/ceo-ttl.png',
     'assets/images/atleticosuzuka.png',
+    'assets/images/top/p_loading.png',
     'img/shinjidai/main-00sp.jpg',
     'img/shinjidai/main-04sp.jpg',
     'img/shinjidai/main-05sp.jpg',
@@ -394,6 +397,11 @@
     'img/ceo/message-bg-pc3.jpg',
     'img/ceo/message-bg-sp3.jpg'
   ];
+  // Ảnh nền CSS có chữ: [bộ chọn, đường dẫn ảnh gốc] -> bản tiếng Việt ở img-vi/
+  var BG_VI = [['#top .u-mainv', 'assets/images/top/p_mainv.jpg']];
+  var bgStyle = document.createElement('style');
+  bgStyle.className = 'i18n-vi-bg';
+  bgStyle.textContent = BG_VI.map(function (b) { return b[0] + '{background-image:url("' + SITE_ROOT + 'img-vi/' + b[1] + '") !important}'; }).join('');
   var swaps = [];   // [img, src gốc, src tiếng Việt]
   function collectImages() {
     document.querySelectorAll('img').forEach(function (img) {
@@ -470,7 +478,7 @@
 
   function apply(lang) {
     var vi = lang === 'vi';
-    if (vi) document.head.appendChild(viFont); else if (viFont.parentNode) viFont.parentNode.removeChild(viFont);
+    [viFont, bgStyle].forEach(function (st) { if (vi) document.head.appendChild(st); else if (st.parentNode) st.parentNode.removeChild(st); });
     textOrig.forEach(function (orig, node) {
       node.nodeValue = vi ? lead(orig) + translate(orig, node.parentNode) + trail(orig) : orig;
     });
