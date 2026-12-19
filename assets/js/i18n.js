@@ -332,26 +332,10 @@
     'img/shinjidai/main-00pc.jpg',
     'img/shinjidai/main-04pc.jpg',
     'img/shinjidai/main-05pc.jpg',
-    'img/shinjidai/maxim-01.jpg',
-    'img/shinjidai/maxim-02.jpg',
-    'img/shinjidai/maxim-03.jpg',
-    'img/shinjidai/maxim-04.jpg',
-    'img/shinjidai/maxim-05.jpg',
-    'img/shinjidai/maxim-06.jpg',
-    'img/shinjidai/maxim-07.jpg',
-    'img/shinjidai/maxim-08.jpg',
-    'img/shinjidai/maxim-09.jpg',
-    'img/shinjidai/maxim-10.jpg',
-    'img/shinjidai/maxim-11.jpg',
-    'img/shinjidai/maxim-12.jpg',
-    'img/shinjidai/maxim-13.jpg',
-    'img/shinjidai/maxim-14.jpg',
-    'img/shinjidai/maxim-15.jpg',
     'img/shinjidai/footbana-01.png',
     'img/bana-08.png',
     'img/ceo/ceo-ttl.png',
     'assets/images/atleticosuzuka.png',
-    'assets/images/top/p_loading.png',
     'img/shinjidai/main-00sp.jpg',
     'img/shinjidai/main-04sp.jpg',
     'img/shinjidai/main-05sp.jpg',
@@ -368,7 +352,6 @@
     'img/shinjidai2/dish07.jpg',
     'img/shinjidai2/dish08.jpg',
     'img/shinjidai2/dish09.jpg',
-    'img/shinjidai/maxim-26.png',
     'img/shinjidai/birthday_bana_pc.png',
     'img/shinjidai/birthday_bana_sp.png',
     'img/linkicon01pc.png',
@@ -398,7 +381,7 @@
     'img/ceo/message-bg-sp3.jpg'
   ];
   // Ảnh nền CSS có chữ: [bộ chọn, đường dẫn ảnh gốc] -> bản tiếng Việt ở img-vi/
-  var BG_VI = [['#top .u-mainv', 'assets/images/top/p_mainv.jpg']];
+  var BG_VI = [];   // ví dụ: [['#top .u-mainv', 'assets/images/top/p_mainv.jpg']]
   var bgStyle = document.createElement('style');
   bgStyle.className = 'i18n-vi-bg';
   bgStyle.textContent = BG_VI.map(function (b) { return b[0] + '{background-image:url("' + SITE_ROOT + 'img-vi/' + b[1] + '") !important}'; }).join('');
