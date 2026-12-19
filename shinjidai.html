@@ -27,15 +27,22 @@
 <body id="ceo" class="page single">
 
 
-<div id="site-nav">
-	<p class="logo"><a href="shinjidai.html" class="sj-home"><img src="assets/images/logo_shinjidai.png" alt="新時代"></a></p>
-	<nav class="sj-nav">
-		<a href="shinjidai_dengushi.html">名物！伝串</a>
-		<a href="shop_search/index.html">店舗一覧</a>
-		<a href="company/topics/news/index.html">ニュース</a>
-		<a href="franchise.html">フランチャイズ</a>
-	</nav>
-</div> <!-- /site-nav -->
+<header id="sj-header">
+	<div class="sj-header-in">
+		<a href="shinjidai.html" class="sj-brand"><img src="assets/images/logo_shinjidai.png" alt="新時代" width="70" height="30"></a>
+		<nav class="sj-menu" id="sj-menu" aria-label="Menu">
+			<a href="shinjidai.html" aria-current="page">トップ</a>
+			<a href="shinjidai_dengushi.html">名物！伝串</a>
+			<a href="shop_search/index.html">店舗のご案内</a>
+			<a href="company/topics/news/index.html">ニュース</a>
+			<a href="franchise.html">フランチャイズ</a>
+		</nav>
+		<a class="sj-book" href="https://fnb2.onekanri.com/booking/fivearrows" target="_blank" rel="noopener">ご予約</a>
+		<div class="sj-lang"></div>
+		<button type="button" class="sj-burger" aria-label="Menu" aria-controls="sj-menu" aria-expanded="false"><span></span></button>
+	</div>
+	<script src="assets/js/sj-header.js"></script>
+</header>
 
 
 <div id="wrapper">
@@ -287,7 +294,7 @@
 <div class="top-menu2b">
   <ul>
     <li>
-	<a href="shop_search/indexbb28.html">
+	<a href="shop_search/index.html">
 	<img class="imgpc" src="img/shinjidai/main-05pc.jpg" alt="新時代44">
 	<img class="imgsp" src="img/shinjidai/main-05sp.jpg" alt="新時代44">
 	</a>
@@ -309,16 +316,25 @@
 <div class="top-menu8">
   <ul>
     <li>
-    <a href="shop_search/indexeb17.html"><img src="img/shinjidai/footbana-01.png" alt="新時代店舗一覧"></a>
+    <a href="shop_search/index.html"><img src="img/shinjidai/footbana-01.png" alt="新時代店舗一覧"></a>
     </li>
     <li>
-    <a href="shop_search/indexbb28.html"><img src="img/shinjidai/footbana-02.png" alt="新時代44店舗一覧"></a>
+    <a href="shop_search/index.html"><img src="img/shinjidai/footbana-02.png" alt="新時代44店舗一覧"></a>
     </li>
   </ul>
 </div>
 
+<section class="sj-store" id="store">
+	<h2 class="sj-store-ttl">店舗のご案内</h2>
+	<p class="sj-store-name">新時代 サイゴン店</p>
+	<p class="sj-store-addr sj-vn" lang="vi">84 Ngô Đức Kế, Sài Gòn, Hồ Chí Minh, Việt Nam</p>
+	<div class="sj-store-map"><iframe src="https://www.google.com/maps?q=84%20Ng%C3%B4%20%C4%90%E1%BB%A9c%20K%E1%BA%BF%2C%20S%C3%A0i%20G%C3%B2n%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh%2C%20Vi%E1%BB%87t%20Nam&amp;output=embed" title="Google Maps" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
+	<p class="sj-store-btn"><a class="sj-store-book" href="https://fnb2.onekanri.com/booking/fivearrows" target="_blank" rel="noopener">ご予約</a> <a class="sj-store-map-btn" href="https://www.google.com/maps/search/?api=1&amp;query=84%20Ng%C3%B4%20%C4%90%E1%BB%A9c%20K%E1%BA%BF%2C%20S%C3%A0i%20G%C3%B2n%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh%2C%20Vi%E1%BB%87t%20Nam" target="_blank" rel="noopener">地図を見る</a></p>
+</section>
+
 <footer>
 	<a class="m-btn-backpage" href="shinjidai.html">TOPへ戻る</a>
+	<p class="sj-footer-addr"><span>新時代 サイゴン店</span> · <span class="sj-vn" lang="vi">84 Ngô Đức Kế, Sài Gòn, Hồ Chí Minh, Việt Nam</span></p>
 	<p class="copy">Copyright PHAD'S All rights reserved.</p>
 </footer>
 

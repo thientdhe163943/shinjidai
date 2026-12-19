@@ -109,15 +109,22 @@ h1.entry-title{
 
 <body id="news" class="page archive">
 
-<div id="site-nav">
-	<p class="logo"><a href="../../../../../../shinjidai.html" class="sj-home"><img src="../../../../../../assets/images/logo_shinjidai.png" alt="新時代"></a></p>
-	<nav class="sj-nav">
-		<a href="../../../../../../shinjidai_dengushi.html">名物！伝串</a>
-		<a href="../../../../../../shop_search/index.html">店舗一覧</a>
-		<a href="../../../index.html">ニュース</a>
-		<a href="../../../../../../franchise.html">フランチャイズ</a>
-	</nav>
-</div> <!-- /site-nav -->
+<header id="sj-header">
+	<div class="sj-header-in">
+		<a href="../../../../../../shinjidai.html" class="sj-brand"><img src="../../../../../../assets/images/logo_shinjidai.png" alt="新時代" width="70" height="30"></a>
+		<nav class="sj-menu" id="sj-menu" aria-label="Menu">
+			<a href="../../../../../../shinjidai.html">トップ</a>
+			<a href="../../../../../../shinjidai_dengushi.html">名物！伝串</a>
+			<a href="../../../../../../shop_search/index.html">店舗のご案内</a>
+			<a href="../../../../../../company/topics/news/index.html" aria-current="page">ニュース</a>
+			<a href="../../../../../../franchise.html">フランチャイズ</a>
+		</nav>
+		<a class="sj-book" href="https://fnb2.onekanri.com/booking/fivearrows" target="_blank" rel="noopener">ご予約</a>
+		<div class="sj-lang"></div>
+		<button type="button" class="sj-burger" aria-label="Menu" aria-controls="sj-menu" aria-expanded="false"><span></span></button>
+	</div>
+	<script src="../../../../../../assets/js/sj-header.js"></script>
+</header>
 
 <div id="wrapper">
 
@@ -134,7 +141,6 @@ h1.entry-title{
 			<ul>
 				<li class="author"><a href="../../../index.html">全てのニュース</a></li>
 				<li class="cat-item cat-item-23"><a href="../../../recent/index.html">お知らせ</a></li>
-				<li class="cat-item cat-item-4"><a href="../../../store/index.html">新店舗情報</a></li>
 				<li class="cat-item cat-item-21"><a href="../../../media/index.html">メディア掲載</a></li>
 				<li class="cat-item cat-item-26"><a href="../../index.html">キャンペーン</a></li>
 				<li class="cat-item cat-item-27"><a href="../../../column/index.html">コラム</a></li>
@@ -148,7 +154,6 @@ h1.entry-title{
 	<option value='0'>その他のカテゴリー</option>
 	<option class="level-0" value="../../../../topics/index.html">その他</option>
 	<option class="level-0" value="../../../index.html">全てのニュース</option>
-	<option class="level-0" value="../../../store/index.html">新店舗情報</option>
 	<option class="level-0" value="../../../media/index.html">メディア掲載</option>
 	<option class="level-0" value="../../../recent/index.html">お知らせ</option>
 	<option class="level-0" value="../../index.html">キャンペーン</option>
@@ -157,32 +162,22 @@ h1.entry-title{
 	</select>
 				 <select id="archive-select">
 				 	<option value="0">月別アーカイブ</option>
-	<option value='../../../../../2026/12/index.html'> 2026年12月 </option>
 	<option value='../../../../../2026/11/index.html'> 2026年11月 </option>
-	<option value='../../../../../2026/10/index.html'> 2026年10月 </option>
 	<option value='../../../../../2026/09/index.html'> 2026年9月 </option>
 	<option value='../../../../../2026/08/index.html'> 2026年8月 </option>
 	<option value='../../../../../2026/07/index.html'> 2026年7月 </option>
-	<option value='../../../../../2026/06/index.html'> 2026年6月 </option>
 	<option value='../../../../../2026/05/index.html'> 2026年5月 </option>
-	<option value='../../../../../2026/04/index.html'> 2026年4月 </option>
 	<option value='../../../../../2026/02/index.html'> 2026年2月 </option>
-	<option value='../../../../../2026/01/index.html'> 2026年1月 </option>
-	<option value='../../../../../2025/12/index.html'> 2025年12月 </option>
-	<option value='../../../../../2025/11/index.html'> 2025年11月 </option>
 	<option value='../../../../../2025/10/index.html'> 2025年10月 </option>
 	<option value='../../../../../2025/09/index.html'> 2025年9月 </option>
 	<option value='../../../../../2025/08/index.html'> 2025年8月 </option>
 	<option value='../../../../../2025/07/index.html'> 2025年7月 </option>
 	<option value='../../../../../2025/06/index.html'> 2025年6月 </option>
-	<option value='../../../../../2025/05/index.html'> 2025年5月 </option>
 	<option value='../../../../../2025/04/index.html'> 2025年4月 </option>
 	<option value='../../../../../2025/03/index.html'> 2025年3月 </option>
 	<option value='../../../../../2025/02/index.html'> 2025年2月 </option>
 	<option value='../../../../../2025/01/index.html'> 2025年1月 </option>
 	<option value='../../../../../2024/12/index.html'> 2024年12月 </option>
-	<option value='../../../../../2024/11/index.html'> 2024年11月 </option>
-	<option value='../../../../../2024/10/index.html'> 2024年10月 </option>
 	<option value='../../../../../2024/09/index.html'> 2024年9月 </option>
 	<option value='../../../../../2024/08/index.html'> 2024年8月 </option>
 	<option value='../../../../../2024/07/index.html'> 2024年7月 </option>
@@ -191,52 +186,16 @@ h1.entry-title{
 	<option value='../../../../../2024/04/index.html'> 2024年4月 </option>
 	<option value='../../../../../2024/03/index.html'> 2024年3月 </option>
 	<option value='../../../../../2024/02/index.html'> 2024年2月 </option>
-	<option value='../../../../../2024/01/index.html'> 2024年1月 </option>
 	<option value='../../../../../2023/12/index.html'> 2023年12月 </option>
 	<option value='../../../../../2023/11/index.html'> 2023年11月 </option>
-	<option value='../../../../../2023/10/index.html'> 2023年10月 </option>
 	<option value='../../../../../2023/09/index.html'> 2023年9月 </option>
 	<option value='../../../../../2023/08/index.html'> 2023年8月 </option>
-	<option value='../../../../../2023/07/index.html'> 2023年7月 </option>
-	<option value='../../../../../2023/06/index.html'> 2023年6月 </option>
 	<option value='../../../../../2023/05/index.html'> 2023年5月 </option>
 	<option value='../../../../../2023/04/index.html'> 2023年4月 </option>
-	<option value='../../../../../2023/03/index.html'> 2023年3月 </option>
 	<option value='../../../../../2023/01/index.html'> 2023年1月 </option>
-	<option value='../../../../../2022/12/index.html'> 2022年12月 </option>
-	<option value='../../../../../2022/11/index.html'> 2022年11月 </option>
 	<option value='../../../../../2022/10/index.html'> 2022年10月 </option>
 	<option value='../../../../../2022/09/index.html'> 2022年9月 </option>
-	<option value='../../../../../2022/08/index.html'> 2022年8月 </option>
-	<option value='../../../../../2022/07/index.html'> 2022年7月 </option>
-	<option value='../../../../../2022/06/index.html'> 2022年6月 </option>
-	<option value='../../../../../2022/05/index.html'> 2022年5月 </option>
-	<option value='../../../../../2022/04/index.html'> 2022年4月 </option>
-	<option value='../../../../../2022/03/index.html'> 2022年3月 </option>
-	<option value='../../../../../2022/01/index.html'> 2022年1月 </option>
 	<option value='../../../../../2021/12/index.html'> 2021年12月 </option>
-	<option value='../../../../../2021/11/index.html'> 2021年11月 </option>
-	<option value='../../../../../2021/10/index.html'> 2021年10月 </option>
-	<option value='../../../../../2021/07/index.html'> 2021年7月 </option>
-	<option value='../../../../../2021/05/index.html'> 2021年5月 </option>
-	<option value='../../../../../2021/03/index.html'> 2021年3月 </option>
-	<option value='../../../../../2021/01/index.html'> 2021年1月 </option>
-	<option value='../../../../../2020/11/index.html'> 2020年11月 </option>
-	<option value='../../../../../2020/09/index.html'> 2020年9月 </option>
-	<option value='../../../../../2020/08/index.html'> 2020年8月 </option>
-	<option value='../../../../../2020/03/index.html'> 2020年3月 </option>
-	<option value='../../../../../2019/03/index.html'> 2019年3月 </option>
-	<option value='../../../../../2018/06/index.html'> 2018年6月 </option>
-	<option value='../../../../../2018/02/index.html'> 2018年2月 </option>
-	<option value='../../../../../2017/11/index.html'> 2017年11月 </option>
-	<option value='../../../../../2017/10/index.html'> 2017年10月 </option>
-	<option value='../../../../../2017/09/index.html'> 2017年9月 </option>
-	<option value='../../../../../2017/03/index.html'> 2017年3月 </option>
-	<option value='../../../../../2017/01/index.html'> 2017年1月 </option>
-	<option value='../../../../../2016/12/index.html'> 2016年12月 </option>
-	<option value='../../../../../2016/10/index.html'> 2016年10月 </option>
-	<option value='../../../../../2016/09/index.html'> 2016年9月 </option>
-	<option value='../../../../../2016/08/index.html'> 2016年8月 </option>
 				 </select>
 			</form>
 		</div> <!-- /select-box -->
@@ -252,7 +211,7 @@ h1.entry-title{
 <!-- /上部リンクバナー -->
 
 
-		<article class="post clearfix">
+			<article class="post clearfix">
 		<p class="thumb">
 			<a href="../../../../../post-kushinohi/index.html"><img width="1600" height="1600" src="../../../../../wp-content/uploads/2024/04/4e73dbdfe5a93062b3f144d5e3d465ea.jpg" class="attachment-full size-full wp-post-image" alt="" loading="lazy" /></a>		</p> <!-- /thumb -->
 		<div class="post-content">
@@ -311,6 +270,7 @@ h1.entry-title{
 
 <footer>
 	<a class="m-btn-backpage" href="../../../../../../shinjidai.html">Topへ戻る</a>
+	<p class="sj-footer-addr"><span>新時代 サイゴン店</span> · <span class="sj-vn" lang="vi">84 Ngô Đức Kế, Sài Gòn, Hồ Chí Minh, Việt Nam</span></p>
 	<p class="copy">Copyright PHAD'S All rights reserved.</p>
 </footer>
 

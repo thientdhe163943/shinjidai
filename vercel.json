@@ -1,6 +1,8 @@
 {
   "redirects": [
     { "source": "/", "destination": "/shinjidai.html", "permanent": false },
-    { "source": "/index.html", "destination": "/shinjidai.html", "permanent": false }
+    { "source": "/index.html", "destination": "/shinjidai.html", "permanent": false },
+    { "source": "/shop_search/indexeb17.html", "destination": "/shop_search/index.html", "permanent": false },
+    { "source": "/shop_search/indexbb28.html", "destination": "/shop_search/index.html", "permanent": false }
   ]
 }

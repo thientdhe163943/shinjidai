@@ -1,32 +1,113 @@
 /* Website riêng cho thương hiệu 新時代 (Shinjidai) */
 
-/* Thanh đen trên cùng: logo 新時代 + menu */
-#site-nav {
-	display: flex !important;
-	align-items: center;
-	gap: 24px;
-	height: 44px;
+/* ===== Menu chung cho mọi trang (#sj-header) ===== */
+/* cố định ở đầu trang; .sj-header-space giữ chỗ cho nội dung (body của trang cũ cao 100% nên sticky không bám được) */
+#sj-header {
+	position: fixed; top: 0; left: 0; right: 0; z-index: 10000;
+	background: #141414;
+	border-bottom: 3px solid #e00012;
+	font-family: "Segoe UI", "Helvetica Neue", "Hiragino Kaku Gothic ProN", Meiryo, Roboto, Arial, sans-serif;
 	line-height: normal;
-	padding: 0 120px 0 16px;
-	box-sizing: border-box;
-	border-spacing: 0;
-	overflow: hidden;
-	white-space: nowrap;
-	background: #222;
+	text-align: left;
 }
-#site-nav .logo { display: block !important; margin: 0; flex-shrink: 0; }
-#site-nav .logo a.sj-home { display: block; background: none !important; padding: 0 !important; }
-#site-nav .logo a.sj-home img { display: block; height: 28px; width: auto; filter: invert(1); }
-/* menu cuộn ngang trong phần của nó, không chui xuống dưới nút đổi ngôn ngữ */
-#site-nav .sj-nav { display: flex; gap: 20px; flex: 1; min-width: 0; overflow-x: auto; scrollbar-width: none; }
-#site-nav .sj-nav::-webkit-scrollbar { display: none; }
-#site-nav .sj-nav a { color: #fff; text-decoration: none; font-size: 13px; font-weight: 600; letter-spacing: .02em; }
-#site-nav .sj-nav a:hover { color: #ffcf3f; }
-@media (max-width: 600px) {
-	#site-nav { gap: 14px; padding-right: 96px; }
-	#site-nav .sj-nav { gap: 14px; }
-	#site-nav .sj-nav a { font-size: 12px; }
+#sj-header .sj-header-in {
+	display: flex; align-items: center; gap: 36px;
+	max-width: 1200px; height: 60px; margin: 0 auto; padding: 0 20px; box-sizing: border-box;
 }
+#sj-header .sj-brand { display: block; flex-shrink: 0; line-height: 0; }
+#sj-header .sj-brand img { display: block; height: 30px; width: auto; filter: invert(1); }
+#sj-header .sj-menu { display: flex; align-items: stretch; align-self: stretch; gap: 28px; flex: 1; min-width: 0; overflow-x: auto; scrollbar-width: none; }
+#sj-header .sj-menu a {
+	position: relative; display: flex; align-items: center;
+	color: rgba(255, 255, 255, .82); font-size: 14px; font-weight: 600; letter-spacing: .03em;
+	text-decoration: none; white-space: nowrap; transition: color .15s;
+}
+#sj-header .sj-menu a::after {
+	content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 3px;
+	background: #e00012; transform: scaleX(0); transition: transform .2s;
+}
+#sj-header .sj-menu a:hover { color: #fff; }
+#sj-header .sj-menu a:hover::after { transform: scaleX(.6); }
+#sj-header .sj-menu a[aria-current="page"] { color: #fff; }
+#sj-header .sj-menu a[aria-current="page"]::after { transform: none; }
+#sj-header a:focus-visible, #sj-header button:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+#sj-header .sj-lang { flex-shrink: 0; margin-left: auto; }
+.sj-header-space { height: 63px; }
+/* nút đổi ngôn ngữ nằm trong thanh menu */
+#sj-header .i18n-switch { position: static; box-shadow: none; }
+#sj-header .sj-burger { display: none; }
 
-/* Logo góc phải (trang nhượng quyền, tìm quán) */
-.header-logo .sj-logo img { background: #fff; padding: 6px 10px; border-radius: 4px; box-sizing: content-box; }
+/* Màn hình hẹp (sj-header.js gắn class sj-compact): menu gom vào nút ☰ */
+#sj-header.sj-compact .sj-header-in { height: 54px; gap: 12px; padding: 0 12px 0 16px; }
+#sj-header.sj-compact .sj-brand img { height: 26px; }
+#sj-header.sj-compact .sj-burger {
+	all: unset; box-sizing: border-box; cursor: pointer;
+	display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; flex-shrink: 0;
+}
+#sj-header.sj-compact .sj-burger span,
+#sj-header.sj-compact .sj-burger span::before,
+#sj-header.sj-compact .sj-burger span::after {
+	display: block; width: 22px; height: 2px; background: #fff; border-radius: 1px; transition: transform .2s, background .2s;
+}
+#sj-header.sj-compact .sj-burger span { position: relative; }
+#sj-header.sj-compact .sj-burger span::before,
+#sj-header.sj-compact .sj-burger span::after { content: ""; position: absolute; left: 0; }
+#sj-header.sj-compact .sj-burger span::before { top: -7px; }
+#sj-header.sj-compact .sj-burger span::after { top: 7px; }
+#sj-header.sj-compact.is-open .sj-burger span { background: transparent; }
+#sj-header.sj-compact.is-open .sj-burger span::before { transform: translateY(7px) rotate(45deg); }
+#sj-header.sj-compact.is-open .sj-burger span::after { transform: translateY(-7px) rotate(-45deg); }
+#sj-header.sj-compact .sj-menu {
+	display: none; position: absolute; top: 100%; left: 0; right: 0;
+	flex-direction: column; gap: 0; padding: 6px 0 12px;
+	background: #141414; border-bottom: 3px solid #e00012; box-shadow: 0 12px 24px rgba(0, 0, 0, .3);
+}
+#sj-header.sj-compact.is-open .sj-menu { display: flex; }
+#sj-header.sj-compact .sj-menu a { padding: 14px 20px; font-size: 15px; border-top: 1px solid rgba(255, 255, 255, .08); }
+#sj-header.sj-compact .sj-menu a::after { left: 0; right: auto; top: 0; bottom: 0; width: 4px; height: auto; transform: scaleY(0); }
+#sj-header.sj-compact .sj-menu a[aria-current="page"]::after { transform: none; }
+#sj-header.sj-compact .sj-menu a:hover::after { transform: scaleY(.6); }
+
+/* Địa chỉ tiếng Việt: dùng font có đủ dấu (Meiryo hiển thị dấu bị lỗi) */
+.sj-vn { font-family: "Segoe UI", "Helvetica Neue", Roboto, Arial, sans-serif; }
+
+/* Trang chủ: khối "Địa chỉ quán" */
+.sj-store { max-width: 860px; margin: 70px auto 50px; padding: 0 16px; text-align: center; box-sizing: border-box; }
+.sj-store-ttl { font-size: 28px; font-weight: 700; letter-spacing: .1em; margin: 0 0 22px; }
+.sj-store-ttl::after { content: ""; display: block; width: 60px; height: 3px; background: #e00012; margin: 14px auto 0; }
+.sj-store-name { font-size: 20px; font-weight: 700; margin: 0 0 6px; }
+.sj-store-addr { font-size: 16px; margin: 0 0 22px; }
+.sj-store-map iframe { display: block; width: 100%; height: 380px; border: 0; }
+.sj-store-btn a { display: inline-block; margin-top: 20px; padding: 12px 36px; background: #e00012; color: #fff; font-weight: 700; text-decoration: none; border-radius: 4px; }
+.sj-store-btn a:hover { opacity: .85; }
+@media (max-width: 600px) { .sj-store-map iframe { height: 280px; } }
+
+/* Chân trang: địa chỉ quán */
+.sj-footer-addr { font-size: 12px; line-height: 1.6; text-align: center; margin: 10px 0 6px; color: #333; }
+#l-footer .sj-footer-addr { color: inherit; }
+
+/* Trang nhượng quyền chỉ có một màn hình: thanh menu nằm đè lên ảnh, không đẩy trang dài thêm */
+body#franchise .sj-header-space { display: none; }
+/* Trang địa chỉ quán: khoảng trống cũ dành cho nút MENU không còn cần */
+body#shop #l-content { padding-top: 40px; }
+/* chân trang nhượng quyền nằm trên ảnh tối */
+body#franchise .sj-footer-addr { color: rgba(255, 255, 255, .85); text-shadow: 0 1px 3px rgba(0, 0, 0, .6); }
+
+/* ===== Nút đặt bàn ===== */
+#sj-header .sj-book {
+	flex-shrink: 0; margin-left: auto; padding: 9px 20px; border-radius: 999px;
+	background: #e00012; color: #fff; font-size: 14px; font-weight: 700; letter-spacing: .04em;
+	text-decoration: none; white-space: nowrap; transition: background .15s;
+}
+#sj-header .sj-book:hover { background: #ff1a2c; }
+#sj-header .sj-book + .sj-lang { margin-left: 0; }
+#sj-header.sj-compact .sj-book { margin-left: auto; padding: 8px 14px; font-size: 13px; }
+/* trang chủ: Đặt bàn là nút chính, Xem bản đồ là nút phụ */
+.sj-store-btn { display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; margin-top: 20px; }
+.sj-store-btn a { margin-top: 0 !important; min-width: 180px; box-sizing: border-box; text-align: center; }
+.sj-store-btn a.sj-store-map-btn { background: #fff; color: #e00012; box-shadow: inset 0 0 0 2px #e00012; }
+/* trang địa chỉ quán */
+.sj-shop-btns { display: flex; flex-direction: column; gap: 10px; }
+.sj-shop-btns .m-btn-common.sj-shop-book { background: #e00012 !important; }
+.sj-shop-btns .m-btn-common:not(.sj-shop-book) { background: #fff !important; color: #e00012 !important; box-shadow: inset 0 0 0 2px #e00012; }
+.sj-shop-btns .m-btn-common:not(.sj-shop-book)::after { border-color: #e00012 !important; }

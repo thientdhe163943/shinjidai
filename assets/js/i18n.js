@@ -18,10 +18,16 @@
     '新時代44': 'Shinjidai 44',
     '株式会社ファッズ [ PHADS ]': 'Công ty PHAD\'S',
     // thanh menu trên cùng
-    '店舗一覧': 'Danh sách quán',
+    'トップ': 'Trang chủ', 'ご予約': 'Đặt bàn', '店舗一覧': 'Danh sách quán',
     'フランチャイズ': 'Nhượng quyền',
     'ニュース': 'Tin tức',
     '続きを見る': 'Xem tiếp',
+    // quán tại Việt Nam
+    '店舗のご案内': 'Địa chỉ quán',
+    '> 店舗のご案内': '> Địa chỉ quán',
+    '新時代 サイゴン店': 'Shinjidai Sài Gòn',
+    '地図を見る': 'Xem bản đồ',
+    '店舗のご案内 | 新時代': 'Địa chỉ quán | Shinjidai',
 
     // Tiêu đề trang
     '新時代 / 新時代44・ブランド紹介 | 新時代': 'Shinjidai / Shinjidai 44 – Giới thiệu thương hiệu',
@@ -509,6 +515,9 @@
       b.addEventListener('click', function () { apply(o[0]); });
       box.appendChild(b);
     });
+    // có thanh menu chung thì đặt nút vào trong thanh menu
+    var slot = document.querySelector("#sj-header .sj-lang");
+    if (slot) { slot.appendChild(box); return; }
     document.body.appendChild(box);
     placeSwitch(box);
     window.addEventListener('load', function () {
@@ -527,7 +536,7 @@
     for (var n = 0; n < 4; n++) {
       var s = box.getBoundingClientRect(), minLeft = Infinity;
       document.querySelectorAll('img,a,button,svg,input,[class*="logo"]').forEach(function (el) {
-        if (box.contains(el) || (el.closest && el.closest('#site-nav'))) return; // thanh menu trên cùng đã chừa chỗ
+        if (box.contains(el) || (el.closest && el.closest('#sj-header'))) return; // thanh menu trên cùng đã chừa chỗ
         var r = el.getBoundingClientRect();
         if (r.width < 4 || r.height < 4 || r.width > W / 2) return;
         if (r.right <= s.left || r.left >= s.right || r.bottom <= s.top || r.top >= s.bottom) return;

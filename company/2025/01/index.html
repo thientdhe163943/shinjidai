@@ -108,15 +108,22 @@ h1.entry-title{
 
 <body id="news" class="page archive">
 
-<div id="site-nav">
-	<p class="logo"><a href="../../../shinjidai.html" class="sj-home"><img src="../../../assets/images/logo_shinjidai.png" alt="新時代"></a></p>
-	<nav class="sj-nav">
-		<a href="../../../shinjidai_dengushi.html">名物！伝串</a>
-		<a href="../../../shop_search/index.html">店舗一覧</a>
-		<a href="../../topics/news/index.html">ニュース</a>
-		<a href="../../../franchise.html">フランチャイズ</a>
-	</nav>
-</div> <!-- /site-nav -->
+<header id="sj-header">
+	<div class="sj-header-in">
+		<a href="../../../shinjidai.html" class="sj-brand"><img src="../../../assets/images/logo_shinjidai.png" alt="新時代" width="70" height="30"></a>
+		<nav class="sj-menu" id="sj-menu" aria-label="Menu">
+			<a href="../../../shinjidai.html">トップ</a>
+			<a href="../../../shinjidai_dengushi.html">名物！伝串</a>
+			<a href="../../../shop_search/index.html">店舗のご案内</a>
+			<a href="../../../company/topics/news/index.html" aria-current="page">ニュース</a>
+			<a href="../../../franchise.html">フランチャイズ</a>
+		</nav>
+		<a class="sj-book" href="https://fnb2.onekanri.com/booking/fivearrows" target="_blank" rel="noopener">ご予約</a>
+		<div class="sj-lang"></div>
+		<button type="button" class="sj-burger" aria-label="Menu" aria-controls="sj-menu" aria-expanded="false"><span></span></button>
+	</div>
+	<script src="../../../assets/js/sj-header.js"></script>
+</header>
 
 <div id="wrapper">
 
@@ -133,7 +140,6 @@ h1.entry-title{
 			<ul>
 				<li class="author"><a href="../../topics/news/index.html">全てのニュース</a></li>
 				<li class="cat-item cat-item-23"><a href="../../topics/news/recent/index.html">お知らせ</a></li>
-				<li class="cat-item cat-item-4"><a href="../../topics/news/store/index.html">新店舗情報</a></li>
 				<li class="cat-item cat-item-21"><a href="../../topics/news/media/index.html">メディア掲載</a></li>
 				<li class="cat-item cat-item-26"><a href="../../topics/news/campaign/index.html">キャンペーン</a></li>
 				<li class="cat-item cat-item-27"><a href="../../topics/news/column/index.html">コラム</a></li>
@@ -147,7 +153,6 @@ h1.entry-title{
 	<option value='0' selected='selected'>その他のカテゴリー</option>
 	<option class="level-0" value="../../topics/topics/index.html">その他</option>
 	<option class="level-0" value="../../topics/news/index.html">全てのニュース</option>
-	<option class="level-0" value="../../topics/news/store/index.html">新店舗情報</option>
 	<option class="level-0" value="../../topics/news/media/index.html">メディア掲載</option>
 	<option class="level-0" value="../../topics/news/recent/index.html">お知らせ</option>
 	<option class="level-0" value="../../topics/news/campaign/index.html">キャンペーン</option>
@@ -156,32 +161,22 @@ h1.entry-title{
 	</select>
 				 <select id="archive-select">
 				 	<option value="0">月別アーカイブ</option>
-	<option value='../../2026/12/index.html'> 2026年12月 </option>
 	<option value='../../2026/11/index.html'> 2026年11月 </option>
-	<option value='../../2026/10/index.html'> 2026年10月 </option>
 	<option value='../../2026/09/index.html'> 2026年9月 </option>
 	<option value='../../2026/08/index.html'> 2026年8月 </option>
 	<option value='../../2026/07/index.html'> 2026年7月 </option>
-	<option value='../../2026/06/index.html'> 2026年6月 </option>
 	<option value='../../2026/05/index.html'> 2026年5月 </option>
-	<option value='../../2026/04/index.html'> 2026年4月 </option>
 	<option value='../../2026/02/index.html'> 2026年2月 </option>
-	<option value='../../2026/01/index.html'> 2026年1月 </option>
-	<option value='../12/index.html'> 2025年12月 </option>
-	<option value='../11/index.html'> 2025年11月 </option>
 	<option value='../10/index.html'> 2025年10月 </option>
 	<option value='../09/index.html'> 2025年9月 </option>
 	<option value='../08/index.html'> 2025年8月 </option>
 	<option value='../07/index.html'> 2025年7月 </option>
 	<option value='../06/index.html'> 2025年6月 </option>
-	<option value='../05/index.html'> 2025年5月 </option>
 	<option value='../04/index.html'> 2025年4月 </option>
 	<option value='../03/index.html'> 2025年3月 </option>
 	<option value='../02/index.html'> 2025年2月 </option>
 	<option value='index.html' selected='selected'> 2025年1月 </option>
 	<option value='../../2024/12/index.html'> 2024年12月 </option>
-	<option value='../../2024/11/index.html'> 2024年11月 </option>
-	<option value='../../2024/10/index.html'> 2024年10月 </option>
 	<option value='../../2024/09/index.html'> 2024年9月 </option>
 	<option value='../../2024/08/index.html'> 2024年8月 </option>
 	<option value='../../2024/07/index.html'> 2024年7月 </option>
@@ -190,52 +185,16 @@ h1.entry-title{
 	<option value='../../2024/04/index.html'> 2024年4月 </option>
 	<option value='../../2024/03/index.html'> 2024年3月 </option>
 	<option value='../../2024/02/index.html'> 2024年2月 </option>
-	<option value='../../2024/01/index.html'> 2024年1月 </option>
 	<option value='../../2023/12/index.html'> 2023年12月 </option>
 	<option value='../../2023/11/index.html'> 2023年11月 </option>
-	<option value='../../2023/10/index.html'> 2023年10月 </option>
 	<option value='../../2023/09/index.html'> 2023年9月 </option>
 	<option value='../../2023/08/index.html'> 2023年8月 </option>
-	<option value='../../2023/07/index.html'> 2023年7月 </option>
-	<option value='../../2023/06/index.html'> 2023年6月 </option>
 	<option value='../../2023/05/index.html'> 2023年5月 </option>
 	<option value='../../2023/04/index.html'> 2023年4月 </option>
-	<option value='../../2023/03/index.html'> 2023年3月 </option>
 	<option value='../../2023/01/index.html'> 2023年1月 </option>
-	<option value='../../2022/12/index.html'> 2022年12月 </option>
-	<option value='../../2022/11/index.html'> 2022年11月 </option>
 	<option value='../../2022/10/index.html'> 2022年10月 </option>
 	<option value='../../2022/09/index.html'> 2022年9月 </option>
-	<option value='../../2022/08/index.html'> 2022年8月 </option>
-	<option value='../../2022/07/index.html'> 2022年7月 </option>
-	<option value='../../2022/06/index.html'> 2022年6月 </option>
-	<option value='../../2022/05/index.html'> 2022年5月 </option>
-	<option value='../../2022/04/index.html'> 2022年4月 </option>
-	<option value='../../2022/03/index.html'> 2022年3月 </option>
-	<option value='../../2022/01/index.html'> 2022年1月 </option>
 	<option value='../../2021/12/index.html'> 2021年12月 </option>
-	<option value='../../2021/11/index.html'> 2021年11月 </option>
-	<option value='../../2021/10/index.html'> 2021年10月 </option>
-	<option value='../../2021/07/index.html'> 2021年7月 </option>
-	<option value='../../2021/05/index.html'> 2021年5月 </option>
-	<option value='../../2021/03/index.html'> 2021年3月 </option>
-	<option value='../../2021/01/index.html'> 2021年1月 </option>
-	<option value='../../2020/11/index.html'> 2020年11月 </option>
-	<option value='../../2020/09/index.html'> 2020年9月 </option>
-	<option value='../../2020/08/index.html'> 2020年8月 </option>
-	<option value='../../2020/03/index.html'> 2020年3月 </option>
-	<option value='../../2019/03/index.html'> 2019年3月 </option>
-	<option value='../../2018/06/index.html'> 2018年6月 </option>
-	<option value='../../2018/02/index.html'> 2018年2月 </option>
-	<option value='../../2017/11/index.html'> 2017年11月 </option>
-	<option value='../../2017/10/index.html'> 2017年10月 </option>
-	<option value='../../2017/09/index.html'> 2017年9月 </option>
-	<option value='../../2017/03/index.html'> 2017年3月 </option>
-	<option value='../../2017/01/index.html'> 2017年1月 </option>
-	<option value='../../2016/12/index.html'> 2016年12月 </option>
-	<option value='../../2016/10/index.html'> 2016年10月 </option>
-	<option value='../../2016/09/index.html'> 2016年9月 </option>
-	<option value='../../2016/08/index.html'> 2016年8月 </option>
 				 </select>
 			</form>
 		</div> <!-- /select-box -->
@@ -251,23 +210,7 @@ h1.entry-title{
 <!-- /上部リンクバナー -->
 
 
-		<article class="post clearfix">
-		<p class="thumb">
-			<a href="../../post-shinjidai-yonagoekimae/index.html"><img width="1787" height="1263" src="../../wp-content/uploads/2025/01/7a2603fab6a8a46e000b016fe3dc027e.jpg" class="attachment-full size-full wp-post-image" alt="" /></a>		</p> <!-- /thumb -->
-		<div class="post-content">
-			<header class="post-header">
-				<h1><a href="../../post-shinjidai-yonagoekimae/index.html">【開店】『新時代　鳥取米子駅前店』2月17日 NEWOPEN</a></h1>
-				<ul class="cat-list">
-										<li><a href="../../topics/news/index.html">全てのニュース</a></li>
-<li><a href="../../topics/news/store/index.html">新店舗情報</a></li>
-				</ul> <!-- /cat-list -->
-				<time>2025.01.23</time>
-			</header> <!-- /post-header -->
-				<p>揚げ皮串発祥の店『新時代』が、鳥取・米子に新店をオープン！ 日本一のパリモチ鶏皮串『伝串』は、新時代の名物であり、これまで累計販売…</p>
-			<p class="more-05"><a href="../../post-shinjidai-yonagoekimae/index.html">続きを見る</a></p>
-		</div> <!-- /post-content -->
-	</article> <!-- /post -->
-	<article class="post clearfix">
+			<article class="post clearfix">
 		<p class="thumb">
 			<a href="../../sanonaoshi-goodmorning-tv/index.html"><img width="1280" height="1280" src="../../wp-content/uploads/2025/01/S__70180875_0.jpg" class="attachment-full size-full wp-post-image" alt="" loading="lazy" /></a>		</p> <!-- /thumb -->
 		<div class="post-content">
@@ -306,22 +249,6 @@ h1.entry-title{
 	</article> <!-- /post -->
 	<article class="post clearfix">
 		<p class="thumb">
-			<a href="../../post-shinjidai-osakahandaimae-3-2-2-3-2-3-2-2/index.html"><img width="1280" height="1280" src="../../wp-content/uploads/2025/01/70f31b8df4a6cdcf105357995bc3822b.jpg" class="attachment-full size-full wp-post-image" alt="" loading="lazy" /></a>		</p> <!-- /thumb -->
-		<div class="post-content">
-			<header class="post-header">
-				<h1><a href="../../post-shinjidai-osakahandaimae-3-2-2-3-2-3-2-2/index.html">新時代愛媛松山大街道店オープンチラシ電話番号訂正のお知らせとお詫び</a></h1>
-				<ul class="cat-list">
-										<li><a href="../../topics/news/recent/index.html">お知らせ</a></li>
-<li><a href="../../topics/news/index.html">全てのニュース</a></li>
-				</ul> <!-- /cat-list -->
-				<time>2025.01.17</time>
-			</header> <!-- /post-header -->
-				<p>平素より新時代をご愛顧いただきありがとうございます。 昨日オープンいたしました「新時代　愛媛松山大街道店」のオープンチラシの 電話…</p>
-			<p class="more-05"><a href="../../post-shinjidai-osakahandaimae-3-2-2-3-2-3-2-2/index.html">続きを見る</a></p>
-		</div> <!-- /post-content -->
-	</article> <!-- /post -->
-	<article class="post clearfix">
-		<p class="thumb">
 			<a href="../../post-dengushi20240731-2-2-2/index.html"><img width="1600" height="1600" src="../../wp-content/uploads/2025/01/c4a0fd93d3e29c6dbea558ffbf9e2cfb.jpg" class="attachment-full size-full wp-post-image" alt="" loading="lazy" /></a>		</p> <!-- /thumb -->
 		<div class="post-content">
 			<header class="post-header">
@@ -342,6 +269,7 @@ h1.entry-title{
 
 <footer>
 	<a class="m-btn-backpage" href="../../../shinjidai.html">Topへ戻る</a>
+	<p class="sj-footer-addr"><span>新時代 サイゴン店</span> · <span class="sj-vn" lang="vi">84 Ngô Đức Kế, Sài Gòn, Hồ Chí Minh, Việt Nam</span></p>
 	<p class="copy">Copyright PHAD'S All rights reserved.</p>
 </footer>
 

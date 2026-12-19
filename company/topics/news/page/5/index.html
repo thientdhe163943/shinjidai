@@ -109,15 +109,22 @@ h1.entry-title{
 
 <body id="news" class="page archive">
 
-<div id="site-nav">
-	<p class="logo"><a href="../../../../../shinjidai.html" class="sj-home"><img src="../../../../../assets/images/logo_shinjidai.png" alt="新時代"></a></p>
-	<nav class="sj-nav">
-		<a href="../../../../../shinjidai_dengushi.html">名物！伝串</a>
-		<a href="../../../../../shop_search/index.html">店舗一覧</a>
-		<a href="../../index.html">ニュース</a>
-		<a href="../../../../../franchise.html">フランチャイズ</a>
-	</nav>
-</div> <!-- /site-nav -->
+<header id="sj-header">
+	<div class="sj-header-in">
+		<a href="../../../../../shinjidai.html" class="sj-brand"><img src="../../../../../assets/images/logo_shinjidai.png" alt="新時代" width="70" height="30"></a>
+		<nav class="sj-menu" id="sj-menu" aria-label="Menu">
+			<a href="../../../../../shinjidai.html">トップ</a>
+			<a href="../../../../../shinjidai_dengushi.html">名物！伝串</a>
+			<a href="../../../../../shop_search/index.html">店舗のご案内</a>
+			<a href="../../../../../company/topics/news/index.html" aria-current="page">ニュース</a>
+			<a href="../../../../../franchise.html">フランチャイズ</a>
+		</nav>
+		<a class="sj-book" href="https://fnb2.onekanri.com/booking/fivearrows" target="_blank" rel="noopener">ご予約</a>
+		<div class="sj-lang"></div>
+		<button type="button" class="sj-burger" aria-label="Menu" aria-controls="sj-menu" aria-expanded="false"><span></span></button>
+	</div>
+	<script src="../../../../../assets/js/sj-header.js"></script>
+</header>
 
 <div id="wrapper">
 
@@ -134,7 +141,6 @@ h1.entry-title{
 			<ul>
 				<li class="author"><a href="../../index.html">全てのニュース</a></li>
 				<li class="cat-item cat-item-23"><a href="../../recent/index.html">お知らせ</a></li>
-				<li class="cat-item cat-item-4"><a href="../../store/index.html">新店舗情報</a></li>
 				<li class="cat-item cat-item-21"><a href="../../media/index.html">メディア掲載</a></li>
 				<li class="cat-item cat-item-26"><a href="../../campaign/index.html">キャンペーン</a></li>
 				<li class="cat-item cat-item-27"><a href="../../column/index.html">コラム</a></li>
@@ -148,7 +154,6 @@ h1.entry-title{
 	<option value='0'>その他のカテゴリー</option>
 	<option class="level-0" value="../../../topics/index.html">その他</option>
 	<option class="level-0" value="../../index.html">全てのニュース</option>
-	<option class="level-0" value="../../store/index.html">新店舗情報</option>
 	<option class="level-0" value="../../media/index.html">メディア掲載</option>
 	<option class="level-0" value="../../recent/index.html">お知らせ</option>
 	<option class="level-0" value="../../campaign/index.html">キャンペーン</option>
@@ -157,32 +162,22 @@ h1.entry-title{
 	</select>
 				 <select id="archive-select">
 				 	<option value="0">月別アーカイブ</option>
-	<option value='../../../../2026/12/index.html'> 2026年12月 </option>
 	<option value='../../../../2026/11/index.html'> 2026年11月 </option>
-	<option value='../../../../2026/10/index.html'> 2026年10月 </option>
 	<option value='../../../../2026/09/index.html'> 2026年9月 </option>
 	<option value='../../../../2026/08/index.html'> 2026年8月 </option>
 	<option value='../../../../2026/07/index.html'> 2026年7月 </option>
-	<option value='../../../../2026/06/index.html'> 2026年6月 </option>
 	<option value='../../../../2026/05/index.html'> 2026年5月 </option>
-	<option value='../../../../2026/04/index.html'> 2026年4月 </option>
 	<option value='../../../../2026/02/index.html'> 2026年2月 </option>
-	<option value='../../../../2026/01/index.html'> 2026年1月 </option>
-	<option value='../../../../2025/12/index.html'> 2025年12月 </option>
-	<option value='../../../../2025/11/index.html'> 2025年11月 </option>
 	<option value='../../../../2025/10/index.html'> 2025年10月 </option>
 	<option value='../../../../2025/09/index.html'> 2025年9月 </option>
 	<option value='../../../../2025/08/index.html'> 2025年8月 </option>
 	<option value='../../../../2025/07/index.html'> 2025年7月 </option>
 	<option value='../../../../2025/06/index.html'> 2025年6月 </option>
-	<option value='../../../../2025/05/index.html'> 2025年5月 </option>
 	<option value='../../../../2025/04/index.html'> 2025年4月 </option>
 	<option value='../../../../2025/03/index.html'> 2025年3月 </option>
 	<option value='../../../../2025/02/index.html'> 2025年2月 </option>
 	<option value='../../../../2025/01/index.html'> 2025年1月 </option>
 	<option value='../../../../2024/12/index.html'> 2024年12月 </option>
-	<option value='../../../../2024/11/index.html'> 2024年11月 </option>
-	<option value='../../../../2024/10/index.html'> 2024年10月 </option>
 	<option value='../../../../2024/09/index.html'> 2024年9月 </option>
 	<option value='../../../../2024/08/index.html'> 2024年8月 </option>
 	<option value='../../../../2024/07/index.html'> 2024年7月 </option>
@@ -191,52 +186,16 @@ h1.entry-title{
 	<option value='../../../../2024/04/index.html'> 2024年4月 </option>
 	<option value='../../../../2024/03/index.html'> 2024年3月 </option>
 	<option value='../../../../2024/02/index.html'> 2024年2月 </option>
-	<option value='../../../../2024/01/index.html'> 2024年1月 </option>
 	<option value='../../../../2023/12/index.html'> 2023年12月 </option>
 	<option value='../../../../2023/11/index.html'> 2023年11月 </option>
-	<option value='../../../../2023/10/index.html'> 2023年10月 </option>
 	<option value='../../../../2023/09/index.html'> 2023年9月 </option>
 	<option value='../../../../2023/08/index.html'> 2023年8月 </option>
-	<option value='../../../../2023/07/index.html'> 2023年7月 </option>
-	<option value='../../../../2023/06/index.html'> 2023年6月 </option>
 	<option value='../../../../2023/05/index.html'> 2023年5月 </option>
 	<option value='../../../../2023/04/index.html'> 2023年4月 </option>
-	<option value='../../../../2023/03/index.html'> 2023年3月 </option>
 	<option value='../../../../2023/01/index.html'> 2023年1月 </option>
-	<option value='../../../../2022/12/index.html'> 2022年12月 </option>
-	<option value='../../../../2022/11/index.html'> 2022年11月 </option>
 	<option value='../../../../2022/10/index.html'> 2022年10月 </option>
 	<option value='../../../../2022/09/index.html'> 2022年9月 </option>
-	<option value='../../../../2022/08/index.html'> 2022年8月 </option>
-	<option value='../../../../2022/07/index.html'> 2022年7月 </option>
-	<option value='../../../../2022/06/index.html'> 2022年6月 </option>
-	<option value='../../../../2022/05/index.html'> 2022年5月 </option>
-	<option value='../../../../2022/04/index.html'> 2022年4月 </option>
-	<option value='../../../../2022/03/index.html'> 2022年3月 </option>
-	<option value='../../../../2022/01/index.html'> 2022年1月 </option>
 	<option value='../../../../2021/12/index.html'> 2021年12月 </option>
-	<option value='../../../../2021/11/index.html'> 2021年11月 </option>
-	<option value='../../../../2021/10/index.html'> 2021年10月 </option>
-	<option value='../../../../2021/07/index.html'> 2021年7月 </option>
-	<option value='../../../../2021/05/index.html'> 2021年5月 </option>
-	<option value='../../../../2021/03/index.html'> 2021年3月 </option>
-	<option value='../../../../2021/01/index.html'> 2021年1月 </option>
-	<option value='../../../../2020/11/index.html'> 2020年11月 </option>
-	<option value='../../../../2020/09/index.html'> 2020年9月 </option>
-	<option value='../../../../2020/08/index.html'> 2020年8月 </option>
-	<option value='../../../../2020/03/index.html'> 2020年3月 </option>
-	<option value='../../../../2019/03/index.html'> 2019年3月 </option>
-	<option value='../../../../2018/06/index.html'> 2018年6月 </option>
-	<option value='../../../../2018/02/index.html'> 2018年2月 </option>
-	<option value='../../../../2017/11/index.html'> 2017年11月 </option>
-	<option value='../../../../2017/10/index.html'> 2017年10月 </option>
-	<option value='../../../../2017/09/index.html'> 2017年9月 </option>
-	<option value='../../../../2017/03/index.html'> 2017年3月 </option>
-	<option value='../../../../2017/01/index.html'> 2017年1月 </option>
-	<option value='../../../../2016/12/index.html'> 2016年12月 </option>
-	<option value='../../../../2016/10/index.html'> 2016年10月 </option>
-	<option value='../../../../2016/09/index.html'> 2016年9月 </option>
-	<option value='../../../../2016/08/index.html'> 2016年8月 </option>
 				 </select>
 			</form>
 		</div> <!-- /select-box -->
@@ -252,181 +211,177 @@ h1.entry-title{
 <!-- /上部リンクバナー -->
 
 
-		<article class="post clearfix">
+			<article class="post clearfix">
 		<p class="thumb">
-			<a href="../../../../post-shinjidai-hamamatuekimae-2-2-2-2-2-2-2-2-2-2-2-4-2-2-2-2-2-2-2-2/index.html"><img width="966" height="932" src="../../../../wp-content/uploads/2025/10/4b5d84f8ea5f5a375d838bd436a4d9a4.jpg" class="attachment-full size-full wp-post-image" alt="" loading="lazy" /></a>		</p> <!-- /thumb -->
+			<a href="../../../../post-dengushi20240131/index.html"><img width="1600" height="1600" src="../../../../wp-content/uploads/2024/02/3d459e6c80652cded0e4154cf201e05f.jpg" class="attachment-full size-full wp-post-image" alt="" /></a>		</p> <!-- /thumb -->
 		<div class="post-content">
 			<header class="post-header">
-				<h1><a href="../../../../post-shinjidai-hamamatuekimae-2-2-2-2-2-2-2-2-2-2-2-4-2-2-2-2-2-2-2-2/index.html">【開店】『新時代　札幌麻生店 』10月27日 NEWOPEN</a></h1>
-				<ul class="cat-list">
-										<li><a href="../../index.html">全てのニュース</a></li>
-<li><a href="../../store/index.html">新店舗情報</a></li>
-				</ul> <!-- /cat-list -->
-				<time>2025.09.20</time>
-			</header> <!-- /post-header -->
-				<p>揚げ皮串発祥の店『新時代』が、札幌・麻生にオープン！ 日本一のパリモチ鶏皮串『伝串』は、新時代の名物であり、これまで累計販売本数2…</p>
-			<p class="more-05"><a href="../../../../post-shinjidai-hamamatuekimae-2-2-2-2-2-2-2-2-2-2-2-4-2-2-2-2-2-2-2-2/index.html">続きを見る</a></p>
-		</div> <!-- /post-content -->
-	</article> <!-- /post -->
-	<article class="post clearfix">
-		<p class="thumb">
-			<a href="../../../../post-shinjidai-hamamatuekimae-2-2-2-2-2-2-2-2-2-2-2-4-2-2-2-2-2-2-2/index.html"><img width="1844" height="1076" src="../../../../wp-content/uploads/2025/10/57bfd72413c9e2ee12bb7dfcb9d6f05a.jpg" class="attachment-full size-full wp-post-image" alt="" loading="lazy" /></a>		</p> <!-- /thumb -->
-		<div class="post-content">
-			<header class="post-header">
-				<h1><a href="../../../../post-shinjidai-hamamatuekimae-2-2-2-2-2-2-2-2-2-2-2-4-2-2-2-2-2-2-2/index.html">【開店】『新時代　松本駅前店 』10月25日 NEWOPEN</a></h1>
-				<ul class="cat-list">
-										<li><a href="../../index.html">全てのニュース</a></li>
-<li><a href="../../store/index.html">新店舗情報</a></li>
-				</ul> <!-- /cat-list -->
-				<time>2025.09.20</time>
-			</header> <!-- /post-header -->
-				<p>揚げ皮串発祥の店『新時代』が、松本駅前にオープン！ 日本一のパリモチ鶏皮串『伝串』は、新時代の名物であり、これまで累計販売本数2.…</p>
-			<p class="more-05"><a href="../../../../post-shinjidai-hamamatuekimae-2-2-2-2-2-2-2-2-2-2-2-4-2-2-2-2-2-2-2/index.html">続きを見る</a></p>
-		</div> <!-- /post-content -->
-	</article> <!-- /post -->
-	<article class="post clearfix">
-		<p class="thumb">
-			<a href="../../../../shinjidai-sougyoubi-2025-9-15/index.html"><img width="1280" height="1024" src="../../../../wp-content/uploads/2025/09/a0eb0578380e9136acf45679e0e48874.jpg" class="attachment-full size-full wp-post-image" alt="" loading="lazy" /></a>		</p> <!-- /thumb -->
-		<div class="post-content">
-			<header class="post-header">
-				<h1><a href="../../../../shinjidai-sougyoubi-2025-9-15/index.html">【新時代創業15周年】2010年９月15日に「さのなおし」が創業～全ては刈谷から始まった～</a></h1>
+				<h1><a href="../../../../post-dengushi20240131/index.html">【速報】伝串累計販売本数♪</a></h1>
 				<ul class="cat-list">
 										<li><a href="../../recent/index.html">お知らせ</a></li>
-<li><a href="../../%E3%81%95%E3%81%AE%E3%81%AA%E3%81%8A%E3%81%97/index.html">さのなおし</a></li>
-<li><a href="../../../topics/index.html">その他</a></li>
-<li><a href="../../campaign/index.html">キャンペーン</a></li>
+<li><a href="../../index.html">全てのニュース</a></li>
+				</ul> <!-- /cat-list -->
+				<time>2024.02.01</time>
+			</header> <!-- /post-header -->
+				<p>リアルタイムでお届け&#x1f4e2; 1月末時点で#伝串 の累計販売本数【227,629,651本】&#x1f525;&#038;#x1f…</p>
+			<p class="more-05"><a href="../../../../post-dengushi20240131/index.html">続きを見る</a></p>
+		</div> <!-- /post-content -->
+	</article> <!-- /post -->
+	<article class="post clearfix">
+		<p class="thumb">
+			<a href="../../../../post-shinjidai-jajajatv/index.html"><img width="1170" height="640" src="../../../../wp-content/uploads/2023/12/S__36716558.jpg" class="attachment-full size-full wp-post-image" alt="" loading="lazy" /></a>		</p> <!-- /thumb -->
+		<div class="post-content">
+			<header class="post-header">
+				<h1><a href="../../../../post-shinjidai-jajajatv/index.html">2023年12月16日、 IBC岩手放送『じゃじゃじゃTV』にて放送されました</a></h1>
+				<ul class="cat-list">
+										<li><a href="../../media/index.html">メディア掲載</a></li>
+<li><a href="../../index.html">全てのニュース</a></li>
+				</ul> <!-- /cat-list -->
+				<time>2023.12.16</time>
+			</header> <!-- /post-header -->
+				<p>2023年12月16日(土)『新時代　盛岡開運橋通り店』『じゃじゃじゃTV』にてTV放映いただきました。 あの話題の”行列のできる…</p>
+			<p class="more-05"><a href="../../../../post-shinjidai-jajajatv/index.html">続きを見る</a></p>
+		</div> <!-- /post-content -->
+	</article> <!-- /post -->
+	<article class="post clearfix">
+		<p class="thumb">
+			<a href="../../../../post-shinjidai-espo/index.html"><img width="544" height="544" src="../../../../wp-content/uploads/2023/12/channels4_profile.jpg" class="attachment-full size-full wp-post-image" alt="" loading="lazy" /></a>		</p> <!-- /thumb -->
+		<div class="post-content">
+			<header class="post-header">
+				<h1><a href="../../../../post-shinjidai-espo/index.html">大人気Youtuber『ESPOIR TRIBE-エスポワール•トライブ-』様、ご来店</a></h1>
+				<ul class="cat-list">
+										<li><a href="../../media/index.html">メディア掲載</a></li>
+<li><a href="../../index.html">全てのニュース</a></li>
+				</ul> <!-- /cat-list -->
+				<time>2023.12.10</time>
+			</header> <!-- /post-header -->
+				<p>2023年12月、『新時代　秋葉原本店』にご来店頂きました。</p>
+			<p class="more-05"><a href="../../../../post-shinjidai-espo/index.html">続きを見る</a></p>
+		</div> <!-- /post-content -->
+	</article> <!-- /post -->
+	<article class="post clearfix">
+		<p class="thumb">
+			<a href="../../../../post-shinjidai-sato/index.html"><img width="400" height="400" src="../../../../wp-content/uploads/2023/12/kR-bJ5Pf_400x400.jpg" class="attachment-full size-full wp-post-image" alt="" loading="lazy" /></a>		</p> <!-- /thumb -->
+		<div class="post-content">
+			<header class="post-header">
+				<h1><a href="../../../../post-shinjidai-sato/index.html">大人気Youtuber『ロシアン佐藤』様、ご来店</a></h1>
+				<ul class="cat-list">
+										<li><a href="../../media/index.html">メディア掲載</a></li>
+<li><a href="../../index.html">全てのニュース</a></li>
+				</ul> <!-- /cat-list -->
+				<time>2023.12.09</time>
+			</header> <!-- /post-header -->
+				<p>2023年8月、『新時代　池袋西口店』にご来店頂きました。【大食い女の日常】お気に入りの激安居酒屋で大豪遊。好きなだけ食べて飲んだ…</p>
+			<p class="more-05"><a href="../../../../post-shinjidai-sato/index.html">続きを見る</a></p>
+		</div> <!-- /post-content -->
+	</article> <!-- /post -->
+	<article class="post clearfix">
+		<p class="thumb">
+			<a href="../../../../torikawakushi-2/index.html"><img width="1600" height="1600" src="../../../../wp-content/uploads/2024/03/84266b1a98c10b01dd816add6a0511fd.jpg" class="attachment-full size-full wp-post-image" alt="" /></a>		</p> <!-- /thumb -->
+		<div class="post-content">
+			<header class="post-header">
+				<h1><a href="../../../../torikawakushi-2/index.html">コラーゲンの宝庫、『旨さと健康』を実現させた伝説の鶏皮串</a></h1>
+				<ul class="cat-list">
+										<li><a href="../../column/index.html">コラム</a></li>
+<li><a href="../../index.html">全てのニュース</a></li>
+				</ul> <!-- /cat-list -->
+				<time>2023.11.30</time>
+			</header> <!-- /post-header -->
+				<p>■鶏皮とは!?コラーゲンをはじめとした栄養の宝庫まずは、鶏皮串の栄養素について説明します。鶏皮の主な成分は、我々の体を構成してくれ…</p>
+			<p class="more-05"><a href="../../../../torikawakushi-2/index.html">続きを見る</a></p>
+		</div> <!-- /post-content -->
+	</article> <!-- /post -->
+	<article class="post clearfix">
+		<p class="thumb">
+			<a href="../../../../post-kushinohi/index.html"><img width="1600" height="1600" src="../../../../wp-content/uploads/2024/04/4e73dbdfe5a93062b3f144d5e3d465ea.jpg" class="attachment-full size-full wp-post-image" alt="" loading="lazy" /></a>		</p> <!-- /thumb -->
+		<div class="post-content">
+			<header class="post-header">
+				<h1><a href="../../../../post-kushinohi/index.html">日本最大のイベント★9月4日の『串の日』は、ファッズの日</a></h1>
+				<ul class="cat-list">
+										<li><a href="../../campaign/index.html">キャンペーン</a></li>
 <li><a href="../../column/index.html">コラム</a></li>
 <li><a href="../../index.html">全てのニュース</a></li>
 				</ul> <!-- /cat-list -->
-				<time>2025.09.18</time>
+				<time>2023.11.16</time>
 			</header> <!-- /post-header -->
-				<p>株式会社ファッズ代表取締役（新時代グループ創業者）さのなおしが2010年9月15日に「新時代」を創業してから、本年で15周年を迎え…</p>
-			<p class="more-05"><a href="../../../../shinjidai-sougyoubi-2025-9-15/index.html">続きを見る</a></p>
+				<p>9月4日は串の日！ファッズグループ150店舗全店、ドリンク全品、何時でも何杯飲んでも1杯94円 串といえば、揚げ皮串の「伝串」です…</p>
+			<p class="more-05"><a href="../../../../post-kushinohi/index.html">続きを見る</a></p>
 		</div> <!-- /post-content -->
 	</article> <!-- /post -->
 	<article class="post clearfix">
 		<p class="thumb">
-			<a href="../../../../post-shinjidai-hamamatuekimae-2-2-2-2-2-2-2-2-2-2-2-4-2-2-2-2-2-2/index.html"><img width="760" height="572" src="../../../../wp-content/uploads/2025/10/4586256400de4427788e7d2d6fa4d8f6.jpg" class="attachment-full size-full wp-post-image" alt="" loading="lazy" /></a>		</p> <!-- /thumb -->
+			<a href="../../../../post-torizou/index.html"><img width="1684" height="1190" src="../../../../wp-content/uploads/2024/02/2942812a86566ebd40d823260ebc5f4f.jpg" class="attachment-full size-full wp-post-image" alt="" loading="lazy" /></a>		</p> <!-- /thumb -->
 		<div class="post-content">
 			<header class="post-header">
-				<h1><a href="../../../../post-shinjidai-hamamatuekimae-2-2-2-2-2-2-2-2-2-2-2-4-2-2-2-2-2-2/index.html">【開店】『新時代　埼玉新所沢駅前店』10月10日 NEWOPEN</a></h1>
+				<h1><a href="../../../../post-torizou/index.html">とりぞうって何者？新時代公式キャラクターを大解剖！</a></h1>
 				<ul class="cat-list">
-										<li><a href="../../index.html">全てのニュース</a></li>
-<li><a href="../../store/index.html">新店舗情報</a></li>
+										<li><a href="../../column/index.html">コラム</a></li>
 				</ul> <!-- /cat-list -->
-				<time>2025.09.14</time>
+				<time>2023.11.13</time>
 			</header> <!-- /post-header -->
-				<p>揚げ皮串発祥の店『新時代』が、新所沢駅前にオープン！ 日本一のパリモチ鶏皮串『伝串』は、新時代の名物であり、これまで累計販売本数2…</p>
-			<p class="more-05"><a href="../../../../post-shinjidai-hamamatuekimae-2-2-2-2-2-2-2-2-2-2-2-4-2-2-2-2-2-2/index.html">続きを見る</a></p>
+				<p>とりぞうってどうやって生まれたの？ とりぞうは、新時代の佐野社長が2008年に作りました。今では新時代の公式キャラクターとして広く…</p>
+			<p class="more-05"><a href="../../../../post-torizou/index.html">続きを見る</a></p>
 		</div> <!-- /post-content -->
 	</article> <!-- /post -->
 	<article class="post clearfix">
 		<p class="thumb">
-			<a href="../../../../post-shinjidai-hamamatuekimae-2-2-2-2-2-2-2-2-2-2-2-4-2-2-2-2-2/index.html"><img width="1150" height="1012" src="../../../../wp-content/uploads/2025/10/00f336d63e8e6045828a6b75cc675b35.jpg" class="attachment-full size-full wp-post-image" alt="" /></a>		</p> <!-- /thumb -->
+			<a href="../../../../post-shinjidai-sapporotv2/index.html"><img width="1170" height="653" src="../../../../wp-content/uploads/2023/09/S__32063510.jpg" class="attachment-full size-full wp-post-image" alt="" /></a>		</p> <!-- /thumb -->
 		<div class="post-content">
 			<header class="post-header">
-				<h1><a href="../../../../post-shinjidai-hamamatuekimae-2-2-2-2-2-2-2-2-2-2-2-4-2-2-2-2-2/index.html">【開店】『新時代  京都西院店』10月6日 NEWOPEN</a></h1>
+				<h1><a href="../../../../post-shinjidai-sapporotv2/index.html">2023年9月26日 北海道テレビ『イチオシ！！』にて放送されました</a></h1>
 				<ul class="cat-list">
-										<li><a href="../../index.html">全てのニュース</a></li>
-<li><a href="../../store/index.html">新店舗情報</a></li>
-				</ul> <!-- /cat-list -->
-				<time>2025.09.14</time>
-			</header> <!-- /post-header -->
-				<p>揚げ皮串発祥の店『新時代』が、京都・西院にオープン！ 日本一のパリモチ鶏皮串『伝串』は、新時代の名物であり、これまで累計販売本数2…</p>
-			<p class="more-05"><a href="../../../../post-shinjidai-hamamatuekimae-2-2-2-2-2-2-2-2-2-2-2-4-2-2-2-2-2/index.html">続きを見る</a></p>
-		</div> <!-- /post-content -->
-	</article> <!-- /post -->
-	<article class="post clearfix">
-		<p class="thumb">
-			<a href="../../../../post-dengushi20250201-2-2-3-2-2-2-2-2-2/index.html"><img width="1600" height="1600" src="../../../../wp-content/uploads/2025/09/IMG_6190.jpg" class="attachment-full size-full wp-post-image" alt="" loading="lazy" /></a>		</p> <!-- /thumb -->
-		<div class="post-content">
-			<header class="post-header">
-				<h1><a href="../../../../post-dengushi20250201-2-2-3-2-2-2-2-2-2/index.html">【速報】8月31日時点、伝串累計販売本数♪</a></h1>
-				<ul class="cat-list">
-										<li><a href="../../recent/index.html">お知らせ</a></li>
+										<li><a href="../../media/index.html">メディア掲載</a></li>
 <li><a href="../../index.html">全てのニュース</a></li>
 				</ul> <!-- /cat-list -->
-				<time>2025.09.06</time>
+				<time>2023.09.28</time>
 			</header> <!-- /post-header -->
-				<p>【祝&#x1f389;累計2億8334万2521本突破！】 いつも 新時代 をご愛顧いただきありがとうございます！ 皆さまに支えら…</p>
-			<p class="more-05"><a href="../../../../post-dengushi20250201-2-2-3-2-2-2-2-2-2/index.html">続きを見る</a></p>
+				<p>9月26日(火)『新時代　札幌北1条店』『イチオシ！！』にてTV放映いただきました。 あの話題の”行列のできる居酒屋”が北海道に初…</p>
+			<p class="more-05"><a href="../../../../post-shinjidai-sapporotv2/index.html">続きを見る</a></p>
 		</div> <!-- /post-content -->
 	</article> <!-- /post -->
 	<article class="post clearfix">
 		<p class="thumb">
-			<a href="../../../../post-shinjidai-hamamatuekimae-2-2-2-2-2-2-2-2-2-2-2-4-2-2-2-2/index.html"><img width="1522" height="1076" src="../../../../wp-content/uploads/2025/08/7114efd833d6fb1d7e18348e565914a1.jpg" class="attachment-full size-full wp-post-image" alt="" /></a>		</p> <!-- /thumb -->
+			<a href="../../../../post-shinjidaisapporotv/index.html"><img width="926" height="523" src="../../../../wp-content/uploads/2023/09/S__32112674.jpg" class="attachment-full size-full wp-post-image" alt="" loading="lazy" /></a>		</p> <!-- /thumb -->
 		<div class="post-content">
 			<header class="post-header">
-				<h1><a href="../../../../post-shinjidai-hamamatuekimae-2-2-2-2-2-2-2-2-2-2-2-4-2-2-2-2/index.html">【開店】『新時代  田町三田店』9月27日 NEWOPEN</a></h1>
+				<h1><a href="../../../../post-shinjidaisapporotv/index.html">2023年9月26日 札幌テレビ『どさんこワイド』にて放送されました</a></h1>
 				<ul class="cat-list">
-										<li><a href="../../index.html">全てのニュース</a></li>
-<li><a href="../../store/index.html">新店舗情報</a></li>
-				</ul> <!-- /cat-list -->
-				<time>2025.08.31</time>
-			</header> <!-- /post-header -->
-				<p>揚げ皮串発祥の店『新時代』が、田町にオープン！ 日本一のパリモチ鶏皮串『伝串』は、新時代の名物であり、これまで累計販売本数2.7億…</p>
-			<p class="more-05"><a href="../../../../post-shinjidai-hamamatuekimae-2-2-2-2-2-2-2-2-2-2-2-4-2-2-2-2/index.html">続きを見る</a></p>
-		</div> <!-- /post-content -->
-	</article> <!-- /post -->
-	<article class="post clearfix">
-		<p class="thumb">
-			<a href="../../../../post-kushinohi-shinjidai-2024-2-2/index.html"><img width="1280" height="720" src="../../../../wp-content/uploads/2025/08/3e99d5ab773f4d91f5e0e96c3b43a0b2.jpg" class="attachment-full size-full wp-post-image" alt="" loading="lazy" /></a>		</p> <!-- /thumb -->
-		<div class="post-content">
-			<header class="post-header">
-				<h1><a href="../../../../post-kushinohi-shinjidai-2024-2-2/index.html">【新時代グループ最大級の祭開催】9月4日「串の日」新時代グループ全国200店舗で全ドリンク 50円（税込55円）イベントを開催</a></h1>
-				<ul class="cat-list">
-										<li><a href="../../recent/index.html">お知らせ</a></li>
-<li><a href="../../campaign/index.html">キャンペーン</a></li>
+										<li><a href="../../media/index.html">メディア掲載</a></li>
 <li><a href="../../index.html">全てのニュース</a></li>
 				</ul> <!-- /cat-list -->
-				<time>2025.08.18</time>
+				<time>2023.09.28</time>
 			</header> <!-- /post-header -->
-				<p>全国に200店舗を展開する飲食チェーン新時代グループは、2025年9月4日（木）「串の日」に、全店にてドリンクを何杯でも・何時でも…</p>
-			<p class="more-05"><a href="../../../../post-kushinohi-shinjidai-2024-2-2/index.html">続きを見る</a></p>
+				<p>9月26日(火)『新時代　札幌北1条店』『どさんこワイド』にてTV放映いただきました。 ”行列のできる居酒屋”としてアナウンサーの…</p>
+			<p class="more-05"><a href="../../../../post-shinjidaisapporotv/index.html">続きを見る</a></p>
 		</div> <!-- /post-content -->
 	</article> <!-- /post -->
 	<article class="post clearfix">
 		<p class="thumb">
-			<a href="../../../../post-dengushi20250201-2-2-3-2-2-2-2-2/index.html"><img width="1600" height="1600" src="../../../../wp-content/uploads/2025/08/S__25649189_0.jpg" class="attachment-full size-full wp-post-image" alt="" loading="lazy" /></a>		</p> <!-- /thumb -->
+			<a href="../../../../post-kushinohi-shinjidai/index.html"><img width="1600" height="1600" src="../../../../wp-content/uploads/2023/08/27f246c6249adea7ddd878d10de24312.jpg" class="attachment-full size-full wp-post-image" alt="" /></a>		</p> <!-- /thumb -->
 		<div class="post-content">
 			<header class="post-header">
-				<h1><a href="../../../../post-dengushi20250201-2-2-3-2-2-2-2-2/index.html">【速報】7月31日時点、伝串累計販売本数♪</a></h1>
+				<h1><a href="../../../../post-kushinohi-shinjidai/index.html">【串の日イベント】日本最大級、全国150店舗にて、9月4日(月)にイベント開催★何時でも、何杯飲んでも、ドリンク全品1杯94円</a></h1>
 				<ul class="cat-list">
-										<li><a href="../../recent/index.html">お知らせ</a></li>
+										<li><a href="../../campaign/index.html">キャンペーン</a></li>
 <li><a href="../../index.html">全てのニュース</a></li>
 				</ul> <!-- /cat-list -->
-				<time>2025.08.16</time>
+				<time>2023.08.22</time>
 			</header> <!-- /post-header -->
-				<p>【祝&#x1f389;累計2億7988万2073本突破！】 いつも 新時代 をご愛顧いただきありがとうございます！ 皆さまに支えら…</p>
-			<p class="more-05"><a href="../../../../post-dengushi20250201-2-2-3-2-2-2-2-2/index.html">続きを見る</a></p>
-		</div> <!-- /post-content -->
-	</article> <!-- /post -->
-	<article class="post clearfix">
-		<p class="thumb">
-			<a href="../../../../post-shinjidai-hamamatuekimae-2-2-2-2-2-2-2-2-2-2-2-4-2-2-2/index.html"><img width="894" height="792" src="../../../../wp-content/uploads/2025/08/379ba226ce87a9082244a2852dd57815.jpg" class="attachment-full size-full wp-post-image" alt="" loading="lazy" /></a>		</p> <!-- /thumb -->
-		<div class="post-content">
-			<header class="post-header">
-				<h1><a href="../../../../post-shinjidai-hamamatuekimae-2-2-2-2-2-2-2-2-2-2-2-4-2-2-2/index.html">【開店】『新時代  神奈川小田原駅前店』9月20日 NEWOPEN</a></h1>
-				<ul class="cat-list">
-										<li><a href="../../index.html">全てのニュース</a></li>
-<li><a href="../../store/index.html">新店舗情報</a></li>
-				</ul> <!-- /cat-list -->
-				<time>2025.08.16</time>
-			</header> <!-- /post-header -->
-				<p>揚げ皮串発祥の店『新時代』が、小田原にオープン！ 日本一のパリモチ鶏皮串『伝串』は、新時代の名物であり、これまで累計販売本数2.7…</p>
-			<p class="more-05"><a href="../../../../post-shinjidai-hamamatuekimae-2-2-2-2-2-2-2-2-2-2-2-4-2-2-2/index.html">続きを見る</a></p>
+				<p>『新時代』の創業者である佐野直史の誕生日である事から、創業以来続けているイベントを今年も開催します！全国150店舗の新時代グループ…</p>
+			<p class="more-05"><a href="../../../../post-kushinohi-shinjidai/index.html">続きを見る</a></p>
 		</div> <!-- /post-content -->
 	</article> <!-- /post -->
 	
 <div class="page-nav">
 	<div class='wp-pagenavi' role='navigation'>
-<span class='pages'>5 / 27</span><a class="previouspostslink" rel="prev" aria-label="前のページ" href="../4/index.html">&laquo;</a><a class="page smaller" title="ページ 1" href="../../index.html">1</a><span class='extend'>...</span><a class="page smaller" title="ページ 3" href="../3/index.html">3</a><a class="page smaller" title="ページ 4" href="../4/index.html">4</a><span aria-current='page' class='current'>5</span><a class="page larger" title="ページ 6" href="../6/index.html">6</a><a class="page larger" title="ページ 7" href="../7/index.html">7</a><span class='extend'>...</span><a class="page larger" title="ページ 27" href="../27/index.html">27</a><a class="nextpostslink" rel="next" aria-label="次のページ" href="../6/index.html">&raquo;</a>
+<span class='pages'>5 / 7</span><a class="previouspostslink" rel="prev" aria-label="前のページ" href="../4/index.html">&laquo;</a><a class="page smaller" title="ページ 1" href="../../index.html">1</a><span class='extend'>...</span><a class="page smaller" title="ページ 3" href="../3/index.html">3</a><a class="page smaller" title="ページ 4" href="../4/index.html">4</a><span aria-current='page' class='current'>5</span><a class="page larger" title="ページ 6" href="../6/index.html">6</a><a class="page larger" title="ページ 7" href="../7/index.html">7</a><a class="nextpostslink" rel="next" aria-label="次のページ" href="../6/index.html">&raquo;</a>
 </div></div> <!-- /page-nav -->
 
 </div> <!-- /contents -->
 
 <footer>
 	<a class="m-btn-backpage" href="../../../../../shinjidai.html">Topへ戻る</a>
+	<p class="sj-footer-addr"><span>新時代 サイゴン店</span> · <span class="sj-vn" lang="vi">84 Ngô Đức Kế, Sài Gòn, Hồ Chí Minh, Việt Nam</span></p>
 	<p class="copy">Copyright PHAD'S All rights reserved.</p>
 </footer>
 
