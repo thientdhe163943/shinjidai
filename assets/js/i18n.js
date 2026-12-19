@@ -17,12 +17,17 @@
     '新時代': 'Shinjidai',
     '新時代44': 'Shinjidai 44',
     '株式会社ファッズ [ PHADS ]': 'Công ty PHAD\'S',
+    // thanh menu trên cùng
+    '店舗一覧': 'Danh sách quán',
+    'フランチャイズ': 'Nhượng quyền',
+    'ニュース': 'Tin tức',
+    '続きを見る': 'Xem tiếp',
 
     // Tiêu đề trang
-    '新時代 / 新時代44・ブランド紹介 | 株式会社ファッズ [ PHAD\'S ]': 'Shinjidai / Shinjidai 44 – Giới thiệu thương hiệu | Công ty PHAD\'S',
-    '伝串 | 株式会社ファッズ [ PHAD\'S ]': 'Dengushi | Công ty PHAD\'S',
-    'Top message | 株式会社ファッズ [ PHAD\'S ]': 'Thông điệp của Chủ tịch | Công ty PHAD\'S',
-    '予約・店舗検索 | 株式会社ファッズ [ PHAD\'S ]': 'Đặt chỗ & Tìm quán | Công ty PHAD\'S',
+    '新時代 / 新時代44・ブランド紹介 | 新時代': 'Shinjidai / Shinjidai 44 – Giới thiệu thương hiệu',
+    '伝串 | 新時代': 'Dengushi | Shinjidai',
+    '予約・店舗検索 | 新時代': 'Đặt chỗ & Tìm quán | Shinjidai',
+    '伝串 新時代・フランチャイズ加盟店募集 | 新時代': 'Nhượng quyền Dengushi Shinjidai | Shinjidai',
 
     // ===== shinjidai.html =====
     '新時代の名物': 'Món đặc trưng của Shinjidai',
@@ -333,9 +338,6 @@
     'img/shinjidai/main-04pc.jpg',
     'img/shinjidai/main-05pc.jpg',
     'img/shinjidai/footbana-01.png',
-    'img/bana-08.png',
-    'img/ceo/ceo-ttl.png',
-    'assets/images/atleticosuzuka.png',
     'img/shinjidai/main-00sp.jpg',
     'img/shinjidai/main-04sp.jpg',
     'img/shinjidai/main-05sp.jpg',
@@ -354,18 +356,6 @@
     'img/shinjidai2/dish09.jpg',
     'img/shinjidai/birthday_bana_pc.png',
     'img/shinjidai/birthday_bana_sp.png',
-    'img/linkicon01pc.png',
-    'img/linkicon02pc.png',
-    'img/linkicon03pc.png',
-    'img/linkicon04pc.png',
-    'img/linkicon01sp.png',
-    'img/linkicon02sp.png',
-    'img/linkicon03sp.png',
-    'img/linkicon04sp.png',
-    'img/gaisyoku_link.png',
-    'img/legendmatch_link.png',
-    'img/sanonaoshi_link2.png',
-    'img/ceo/message-h4B.png',
     'img/dengushi/dengushi-bg-pc8.jpg',
     'img/dengushi/dengushi-bg-sp8.jpg',
     'img/dengushi/dengushi-bg-pc10b.jpg',
@@ -377,7 +367,6 @@
     'img/dengushi/dengushi_youtube9H.png',
     'img/dengushi/dengushi_youtube12.png',
     'img/shinjidai2/dengushi_mohou11.png',
-    'img/ceo/message-bg-pc3.jpg',
     'img/ceo/message-bg-sp3.jpg'
   ];
   // Ảnh nền CSS có chữ: [bộ chọn, đường dẫn ảnh gốc] -> bản tiếng Việt ở img-vi/
@@ -485,15 +474,15 @@
   function addSwitch() {
     var css = document.createElement('style');
     css.textContent =
-      '.i18n-switch{position:fixed;left:50%;top:6px;transform:translateX(-50%);z-index:2147483000;display:flex;border-radius:999px;overflow:hidden;' +
-      'box-shadow:0 2px 10px rgba(0,0,0,.3);font:600 12px/1 "Hiragino Sans","Meiryo",Arial,sans-serif;background:#fff}' +
-      '.i18n-switch button{all:unset;cursor:pointer;padding:8px 12px;color:#333;background:#fff;white-space:nowrap}' +
-      '.i18n-switch button+button{border-left:1px solid #ddd}' +
-      '.i18n-switch button[aria-pressed="true"]{background:#e00012;color:#fff}' +
-      '.i18n-switch button:focus-visible{outline:3px solid #000;outline-offset:-3px}' +
-      // màn hình hẹp: nhãn ngắn để không che logo / "Trang chủ" ở đầu trang
-      '.i18n-switch .s{display:none}' +
-      '@media (max-width:600px){.i18n-switch .l{display:none}.i18n-switch .s{display:inline}.i18n-switch button{padding:7px 10px}}' +
+      '.i18n-switch{position:fixed;right:12px;top:6px;z-index:2147483000;display:flex;border-radius:999px;overflow:hidden;' +
+      'box-shadow:0 2px 10px rgba(0,0,0,.3);background:#fff;padding:3px;gap:2px}' +
+      '.i18n-switch button{all:unset;cursor:pointer;display:flex;padding:5px 8px;border-radius:999px;background:#fff}' +
+      '.i18n-switch svg{display:block;width:26px;height:17px;border-radius:2px;box-shadow:0 0 0 1px rgba(0,0,0,.18);' +
+      'opacity:.55;filter:grayscale(.5);transition:opacity .15s,filter .15s}' +
+      '.i18n-switch button:hover svg{opacity:.8;filter:none}' +
+      '.i18n-switch button[aria-pressed="true"]{background:#ececec}' +
+      '.i18n-switch button[aria-pressed="true"] svg{opacity:1;filter:none}' +
+      '.i18n-switch button:focus-visible{outline:2px solid #000;outline-offset:-2px}' +
       // trang 店舗一覧: nhãn & nút tiếng Việt dài hơn tiếng Nhật
       'html.lang-vi .item-ttl{white-space:nowrap;flex-shrink:0;letter-spacing:0;font-size:12px;text-align:center}' +
       'html.lang-vi .item-ttl.length-long{min-width:80px}' +
@@ -503,17 +492,52 @@
     box.className = 'i18n-switch';
     box.setAttribute('role', 'group');
     box.setAttribute('aria-label', 'Language / 言語 / Ngôn ngữ');
-    [['ja', '日本語', 'JP'], ['vi', 'Tiếng Việt', 'VN']].forEach(function (o) {
+    // cờ vẽ bằng SVG (emoji cờ không hiển thị trên Windows)
+    var FLAG = {
+      ja: '<rect width="30" height="20" fill="#fff"/><circle cx="15" cy="10" r="6" fill="#bc002d"/>',
+      vi: '<rect width="30" height="20" fill="#da251d"/><polygon fill="#ff0" points="15,4 16.35,8.15 20.71,8.15 ' +
+        '17.18,10.71 18.53,14.85 15,12.29 11.47,14.85 12.82,10.71 9.29,8.15 13.65,8.15"/>'
+    };
+    [['ja', '日本語'], ['vi', 'Tiếng Việt']].forEach(function (o) {
       var b = document.createElement('button');
       b.type = 'button';
       b.setAttribute('data-lang', o[0]);
       b.setAttribute('lang', o[0]);
       b.setAttribute('aria-label', o[1]);
-      b.innerHTML = '<span class="l">' + o[1] + '</span><span class="s" aria-hidden="true">' + o[2] + '</span>';
+      b.title = o[1];
+      b.innerHTML = '<svg viewBox="0 0 30 20" aria-hidden="true">' + FLAG[o[0]] + '</svg>';
       b.addEventListener('click', function () { apply(o[0]); });
       box.appendChild(b);
     });
     document.body.appendChild(box);
+    placeSwitch(box);
+    window.addEventListener('load', function () {
+      placeSwitch(box);
+      setTimeout(function () { placeSwitch(box); }, 3000); // trang chủ có màn hình mở đầu
+    });
+    var rt;
+    window.addEventListener('resize', function () { clearTimeout(rt); rt = setTimeout(function () { placeSwitch(box); }, 150); });
+  }
+
+  // Đặt nút ở góc phải trên; nếu ở đó có logo / nút / link của trang thì lùi sang trái chúng.
+  function placeSwitch(box) {
+    if (window.scrollY > 0) return; // chỉ đo khi đang ở đầu trang
+    var gap = 12, W = document.documentElement.clientWidth;
+    box.style.right = gap + 'px';
+    for (var n = 0; n < 4; n++) {
+      var s = box.getBoundingClientRect(), minLeft = Infinity;
+      document.querySelectorAll('img,a,button,svg,input,[class*="logo"]').forEach(function (el) {
+        if (box.contains(el) || (el.closest && el.closest('#site-nav'))) return; // thanh menu trên cùng đã chừa chỗ
+        var r = el.getBoundingClientRect();
+        if (r.width < 4 || r.height < 4 || r.width > W / 2) return;
+        if (r.right <= s.left || r.left >= s.right || r.bottom <= s.top || r.top >= s.bottom) return;
+        var cs = getComputedStyle(el);
+        if (cs.visibility === 'hidden' || +cs.opacity === 0) return;
+        if (r.left < minLeft) minLeft = r.left;
+      });
+      if (minLeft === Infinity) return;
+      box.style.right = Math.ceil(W - minLeft + 8) + 'px';
+    }
   }
 
   function init() {

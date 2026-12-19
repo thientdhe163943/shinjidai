@@ -101,24 +101,27 @@ h1.entry-title{
 
   gtag('config', 'UA-219971529-4');
 </script>
-<meta name="google-site-verification" content="8KVl6tvpqdyEwOji4IwX6XrLmbHrS2o7Z04tS5MZ1p0" /></head>
+<meta name="google-site-verification" content="8KVl6tvpqdyEwOji4IwX6XrLmbHrS2o7Z04tS5MZ1p0" /><link rel="stylesheet" href="../../assets/css/shinjidai-only.css">
+</head>
 
 <body id="news" class="page archive">
 
 <div id="site-nav">
-	<p class="logo"><a href="../../index.html">TOPページ</a></p>
+	<p class="logo"><a href="../../shinjidai.html" class="sj-home"><img src="../../assets/images/logo_shinjidai.png" alt="新時代"></a></p>
+	<nav class="sj-nav">
+		<a href="../../shinjidai_dengushi.html">名物！伝串</a>
+		<a href="../../shop_search/index.html">店舗一覧</a>
+		<a href="../topics/news/index.html">ニュース</a>
+		<a href="../../franchise.html">フランチャイズ</a>
+	</nav>
 </div> <!-- /site-nav -->
 
 <div id="wrapper">
 
 <header id="header">
 	<h1>
-	<img src="https://www.phads.jp/img/news-top4.jpg" alt="株式会社ファッズの５ブランド" style="height:200px;">
-	<a href="https://www.instagram.com/sanonaoshi/" target="_blank">
-	<img src="https://www.phads.jp/img/sanonaoshi_link2.png" alt="新時代グループ創業者さのなおし" style="height:150px;margin:25px 0px;">
-	</a>
+	<img src="https://www.phads.jp/img/shinjidai/main-logo.png" alt="新時代" style="height:160px;">
 	</h1>
-	<h2><a href="https://www.phads.jp/company/"><img src="https://www.phads.jp/company/wp-content/themes/phads/img/common/logo-02.png" alt="PHAD'S"></a></h2>
 </header> <!-- /header -->
 
 <div class="page-menu">
@@ -140,15 +143,15 @@ h1.entry-title{
 
 <select  name='cat-select' id='cat-select' class='postform' >
 	<option value='0' selected='selected'>その他のカテゴリー</option>
-	<option class="level-0" value="topics">その他</option>
-	<option class="level-0" value="news">全てのニュース</option>
-	<option class="level-0" value="store">新店舗情報</option>
-	<option class="level-0" value="media">メディア掲載</option>
-	<option class="level-0" value="recent">お知らせ</option>
-	<option class="level-0" value="campaign">キャンペーン</option>
-	<option class="level-0" value="column">コラム</option>
-	<option class="level-0" value="%e3%81%95%e3%81%ae%e3%81%aa%e3%81%8a%e3%81%97">さのなおし</option>
-</select>
+	<option class="level-0" value="../topics/topics/index.html">その他</option>
+	<option class="level-0" value="../topics/news/index.html">全てのニュース</option>
+	<option class="level-0" value="../topics/news/store/index.html">新店舗情報</option>
+	<option class="level-0" value="../topics/news/media/index.html">メディア掲載</option>
+	<option class="level-0" value="../topics/news/recent/index.html">お知らせ</option>
+	<option class="level-0" value="../topics/news/campaign/index.html">キャンペーン</option>
+	<option class="level-0" value="../topics/news/column/index.html">コラム</option>
+	<option class="level-0" value="../topics/news/%E3%81%95%E3%81%AE%E3%81%AA%E3%81%8A%E3%81%97/index.html">さのなおし</option>
+	</select>
 				 <select id="archive-select">
 				 	<option value="0">月別アーカイブ</option>
 	<option value='https://www.phads.jp/company/2026/12/'> 2026年12月 </option>
@@ -246,13 +249,12 @@ h1.entry-title{
 </div> <!-- /page-menu -->
 <div class="topic-path">
 <!-- Breadcrumb NavXT 7.3.0 -->
-<span property="itemListElement" typeof="ListItem"><a property="item" typeof="WebPage" title="Go to 株式会社ファッズ [ PHAD&#039;S ]." href="https://www.phads.jp/" class="home" ><span property="name">株式会社ファッズ [ PHAD&#039;S ]</span></a><meta property="position" content="1"></span> &gt; <span property="itemListElement" typeof="ListItem"><span property="name" class="404 current-item">404</span><meta property="url" content=""><meta property="position" content="2"></span></div> <!-- /topic-path -->
+<span property="itemListElement" typeof="ListItem"><a property="item" typeof="WebPage" title="Go to 新時代." href="../../shinjidai.html" class="home" ><span property="name">新時代</span></a><meta property="position" content="1"></span> &gt; <span property="itemListElement" typeof="ListItem"><span property="name" class="404 current-item">404</span><meta property="url" content=""><meta property="position" content="2"></span></div> <!-- /topic-path -->
 
 <div id="contents" class="clearfix">
 
 
 <!-- /上部リンクバナー -->
-<a href="../post-sanonaoshi-award/index.html" target="_blank"><img src="https://phads.chicappa.jp/phads/img/news/gaisyoku_banner3.png" alt="外食アワード受賞" style="width:100%;"></a>
 
 
 	<div class="notice">
@@ -277,7 +279,7 @@ var cat = document.getElementById('cat-select');
 function cat_select() {
 	var cat_val = cat.options[cat.selectedIndex].value;
 	if ( cat_val != 0 ) {
-		location.href = 'https://www.phads.jp/company/topics/'+cat_val;
+		location.href = cat_val;
 	}
 }
 cat.onchange = cat_select;

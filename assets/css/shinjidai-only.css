@@ -1,0 +1,32 @@
+/* Website riêng cho thương hiệu 新時代 (Shinjidai) */
+
+/* Thanh đen trên cùng: logo 新時代 + menu */
+#site-nav {
+	display: flex !important;
+	align-items: center;
+	gap: 24px;
+	height: 44px;
+	line-height: normal;
+	padding: 0 120px 0 16px;
+	box-sizing: border-box;
+	border-spacing: 0;
+	overflow: hidden;
+	white-space: nowrap;
+	background: #222;
+}
+#site-nav .logo { display: block !important; margin: 0; flex-shrink: 0; }
+#site-nav .logo a.sj-home { display: block; background: none !important; padding: 0 !important; }
+#site-nav .logo a.sj-home img { display: block; height: 28px; width: auto; filter: invert(1); }
+/* menu cuộn ngang trong phần của nó, không chui xuống dưới nút đổi ngôn ngữ */
+#site-nav .sj-nav { display: flex; gap: 20px; flex: 1; min-width: 0; overflow-x: auto; scrollbar-width: none; }
+#site-nav .sj-nav::-webkit-scrollbar { display: none; }
+#site-nav .sj-nav a { color: #fff; text-decoration: none; font-size: 13px; font-weight: 600; letter-spacing: .02em; }
+#site-nav .sj-nav a:hover { color: #ffcf3f; }
+@media (max-width: 600px) {
+	#site-nav { gap: 14px; padding-right: 96px; }
+	#site-nav .sj-nav { gap: 14px; }
+	#site-nav .sj-nav a { font-size: 12px; }
+}
+
+/* Logo góc phải (trang nhượng quyền, tìm quán) */
+.header-logo .sj-logo img { background: #fff; padding: 6px 10px; border-radius: 4px; box-sizing: content-box; }
