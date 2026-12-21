@@ -56,6 +56,7 @@
     '豊田スタジアム': 'Sân vận động Toyota',
     '今月誕生日のお客様へ': 'Dành cho khách có sinh nhật trong tháng',
     '新時代の姉妹ブランド': 'Thương hiệu chị em của Shinjidai',
+    '現在、お知らせはありません。': 'Hiện chưa có tin tức nào.',
     '新時代店舗一覧': 'Danh sách quán Shinjidai',
     '新時代44店舗一覧': 'Danh sách quán Shinjidai 44',
     '新時代公式Instagram': 'Instagram Shinjidai', '新時代公式Facebook': 'Fanpage Shinjidai', '新時代公式TikTok': 'TikTok Shinjidai',
