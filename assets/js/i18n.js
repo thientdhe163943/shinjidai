@@ -303,6 +303,14 @@
       var ttl = box && box.querySelector('.item-ttl');
       if (ttl && /営業時間|駐車場|Giờ mở cửa|Bãi đỗ xe/.test(ttl.getAttribute('data-ja') || ttl.textContent)) return translateHours(key);
     }
+    // Câu có emoji ở đầu hoặc cuối (◾️, 📢, 🔥…): tra phần chữ ở giữa rồi giữ nguyên emoji
+    var EMO = '(?:[\\u203c\\u2049\\u2190-\\u2bff\\ufe0f\\u200d ]|[\\ud83c-\\ud83e][\\udc00-\\udfff])+';
+    var head = (key.match(new RegExp('^' + EMO)) || [''])[0];
+    var tail = (key.slice(head.length).match(new RegExp(EMO + '$')) || [''])[0];
+    if ((head || tail) && head.length + tail.length < key.length) {
+      var mid = translate(key.slice(head.length, key.length - tail.length), el);
+      if (mid != null) return head + mid + tail;
+    }
     return translatePattern(key);
   }
 
