@@ -13,7 +13,8 @@
   var VI = {
     // Dùng chung
     'TOPページ': 'Trang chủ',
-    'TOPへ戻る': 'Về đầu trang',
+    'TOPへ戻る': 'Lên đầu trang',
+    '運営会社': 'Đơn vị chủ quán', '開発': 'Phát triển bởi',
     '新時代': 'Shinjidai',
     '新時代44': 'Shinjidai 44',
     '株式会社ファッズ [ PHADS ]': 'Công ty PHAD\'S',
